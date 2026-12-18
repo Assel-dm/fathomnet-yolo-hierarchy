@@ -27,8 +27,18 @@ from ultralytics.utils.files import increment_path
 class HierarchyDetectionValidator(DetectionValidator):
     """Keep native AP and add an independent class-agnostic hierarchy diagnostic"""
 
-    def __init__(self, *args, taxonomy, distance_mode="edge_count", match_iou=0.5, diagnostic_conf=0.25, **kwargs):
+    def __init__(
+        self,
+        *args,
+        taxonomy,
+        distance_mode="edge_count",
+        match_iou=0.5,
+        diagnostic_conf=0.25,
+        fgvc_adapted=None,
+        **kwargs,
+    ):
         super().__init__(*args, **kwargs)
+        self.fgvc_adapted = fgvc_adapted
         self.taxonomy_path = Path(taxonomy).expanduser().resolve()
         self.distance_mode = distance_mode
         self.match_iou = match_iou
@@ -47,6 +57,12 @@ class HierarchyDetectionValidator(DetectionValidator):
             self.taxonomy, iou_threshold=self.match_iou, conf_threshold=self.diagnostic_conf
         )
         self.hierarchy_rows = []
+        if self.fgvc_adapted:
+            from fathomnet_yolo.fgvc_report import load_trees, val_index
+
+            _, self.adapted = load_trees(self.taxonomy_path, self.fgvc_adapted, self.names)
+            self.fgvc_index = val_index(Path(self.args.data).parent)
+            self.matched_scores = []
 
     def postprocess(self, preds):
         raw = preds[0] if isinstance(preds, (tuple, list)) else preds
@@ -79,6 +95,10 @@ class HierarchyDetectionValidator(DetectionValidator):
             scores = diagnostic_scores.detach().cpu().float().numpy()
             targets = truth["cls"].detach().cpu().numpy().astype("int64")
             matches = self.hierarchy.update(truth["bboxes"].detach().cpu().float().numpy(), targets, boxes, scores)
+            if self.fgvc_adapted:
+                from fathomnet_yolo.fgvc_report import original_boxes
+
+                image_id, ids, original_gt, original_pred = original_boxes(truth, boxes, self.fgvc_index, targets)
             for gt_index, pred_index, overlap in matches:
                 ranking = (-scores[pred_index]).argsort(kind="stable")
                 self.hierarchy_rows.append(
@@ -92,6 +112,15 @@ class HierarchyDetectionValidator(DetectionValidator):
                         "top20_classes": ranking[:20].tolist(),
                     }
                 )
+
+                if self.fgvc_adapted:
+                    self.hierarchy_rows[-1].update(
+                        image_id=image_id,
+                        annotation_id=ids[gt_index],
+                        gt_xyxy=original_gt[gt_index].tolist(),
+                        pred_xyxy=original_pred[pred_index].tolist(),
+                    )
+                    self.matched_scores.append(scores[pred_index].copy())
 
     def get_stats(self):
         stats = super().get_stats()
@@ -115,6 +144,20 @@ class HierarchyDetectionValidator(DetectionValidator):
                 "metrics": self.hierarchy.compute(self.alternative_taxonomy),
             },
         }
+        if self.fgvc_adapted:
+            from fathomnet_yolo.fgvc_report import export_matches
+
+            if self.fgvc_index:
+                raise ValueError(f"Missing {len(self.fgvc_index)} validation images")
+            self.hierarchy_report["fgvc"] = export_matches(
+                self.save_dir,
+                self.hierarchy_rows,
+                self.matched_scores,
+                self.taxonomy,
+                self.adapted,
+                self.hierarchy.num_gt,
+            )
+            self.hierarchy_report["adapted_sha256"] = _sha256(self.fgvc_adapted)
         for filename, payload in (
             ("hierarchy_metrics.json", self.hierarchy_report),
             ("hierarchy_matches.json", self.hierarchy_rows),
@@ -162,7 +205,10 @@ def main(argv=None):
     parser.add_argument("--distance-mode", choices=("edge_count", "lca_height"), default="edge_count")
     parser.add_argument("--iou", type=float, default=0.7, help="NMS IoU, shared by native and diagnostic NMS")
     parser.add_argument("--max-det", type=int, default=300)
+    parser.add_argument("--fgvc-adapted", type=Path, help="Enable FGVC val exports using this adapted tree")
     args = parser.parse_args(argv)
+    if args.fgvc_adapted and (args.split != "val" or args.distance_mode != "edge_count"):
+        parser.error("FGVC comparison requires validation with edge_count")
     if RANK != -1 or "," in str(args.device):
         parser.error("Run this diagnostic in one process on one device, without torchrun/DDP.")
     if args.batch < 1 or args.imgsz < 1 or args.workers < 0 or args.max_det < 1:
@@ -201,7 +247,7 @@ def main(argv=None):
         "single_cls": False,
         "agnostic_nms": False,
         "augment": False,
-        "plots": True,
+        "plots": not args.fgvc_adapted,
         "save_json": False,
         "save_txt": False,
         "project": str(output.parent),
@@ -209,6 +255,7 @@ def main(argv=None):
     }
     validator = HierarchyDetectionValidator(
         taxonomy=args.taxonomy,
+        fgvc_adapted=args.fgvc_adapted,
         distance_mode=args.distance_mode,
         match_iou=args.match_iou,
         diagnostic_conf=args.diagnostic_conf,
