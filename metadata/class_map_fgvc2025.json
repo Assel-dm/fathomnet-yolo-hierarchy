@@ -1,0 +1,397 @@
+[
+  {
+    "yolo_id": 0,
+    "category_id": 1,
+    "name": "Abyssocucumis abyssorum"
+  },
+  {
+    "yolo_id": 1,
+    "category_id": 2,
+    "name": "Acanthascinae"
+  },
+  {
+    "yolo_id": 2,
+    "category_id": 3,
+    "name": "Acanthoptilum"
+  },
+  {
+    "yolo_id": 3,
+    "category_id": 4,
+    "name": "Actinernus"
+  },
+  {
+    "yolo_id": 4,
+    "category_id": 5,
+    "name": "Actiniaria"
+  },
+  {
+    "yolo_id": 5,
+    "category_id": 6,
+    "name": "Actinopterygii"
+  },
+  {
+    "yolo_id": 6,
+    "category_id": 7,
+    "name": "Amphipoda"
+  },
+  {
+    "yolo_id": 7,
+    "category_id": 8,
+    "name": "Apostichopus leukothele"
+  },
+  {
+    "yolo_id": 8,
+    "category_id": 9,
+    "name": "Asbestopluma"
+  },
+  {
+    "yolo_id": 9,
+    "category_id": 10,
+    "name": "Asbestopluma monticola"
+  },
+  {
+    "yolo_id": 10,
+    "category_id": 11,
+    "name": "Asteroidea"
+  },
+  {
+    "yolo_id": 11,
+    "category_id": 12,
+    "name": "Benthocodon pedunculata"
+  },
+  {
+    "yolo_id": 12,
+    "category_id": 13,
+    "name": "Brisingida"
+  },
+  {
+    "yolo_id": 13,
+    "category_id": 14,
+    "name": "Caridea"
+  },
+  {
+    "yolo_id": 14,
+    "category_id": 15,
+    "name": "Ceriantharia"
+  },
+  {
+    "yolo_id": 15,
+    "category_id": 16,
+    "name": "Chionoecetes tanneri"
+  },
+  {
+    "yolo_id": 16,
+    "category_id": 17,
+    "name": "Chorilia longipes"
+  },
+  {
+    "yolo_id": 17,
+    "category_id": 18,
+    "name": "Corallimorphus pilatus"
+  },
+  {
+    "yolo_id": 18,
+    "category_id": 19,
+    "name": "Crinoidea"
+  },
+  {
+    "yolo_id": 19,
+    "category_id": 20,
+    "name": "Delectopecten"
+  },
+  {
+    "yolo_id": 20,
+    "category_id": 21,
+    "name": "Elpidia"
+  },
+  {
+    "yolo_id": 21,
+    "category_id": 22,
+    "name": "Farrea"
+  },
+  {
+    "yolo_id": 22,
+    "category_id": 23,
+    "name": "Florometra serratissima"
+  },
+  {
+    "yolo_id": 23,
+    "category_id": 24,
+    "name": "Funiculina"
+  },
+  {
+    "yolo_id": 24,
+    "category_id": 25,
+    "name": "Gastropoda"
+  },
+  {
+    "yolo_id": 25,
+    "category_id": 26,
+    "name": "Gersemia juliepackardae"
+  },
+  {
+    "yolo_id": 26,
+    "category_id": 27,
+    "name": "Heterocarpus"
+  },
+  {
+    "yolo_id": 27,
+    "category_id": 28,
+    "name": "Heterochone calyx"
+  },
+  {
+    "yolo_id": 28,
+    "category_id": 29,
+    "name": "Heteropolypus ritteri"
+  },
+  {
+    "yolo_id": 29,
+    "category_id": 30,
+    "name": "Hexactinellida"
+  },
+  {
+    "yolo_id": 30,
+    "category_id": 31,
+    "name": "Hippasteria"
+  },
+  {
+    "yolo_id": 31,
+    "category_id": 32,
+    "name": "Holothuroidea"
+  },
+  {
+    "yolo_id": 32,
+    "category_id": 33,
+    "name": "Hormathiidae"
+  },
+  {
+    "yolo_id": 33,
+    "category_id": 34,
+    "name": "Isidella tentaculum"
+  },
+  {
+    "yolo_id": 34,
+    "category_id": 35,
+    "name": "Isididae"
+  },
+  {
+    "yolo_id": 35,
+    "category_id": 36,
+    "name": "Isosicyonis"
+  },
+  {
+    "yolo_id": 36,
+    "category_id": 37,
+    "name": "Keratoisis"
+  },
+  {
+    "yolo_id": 37,
+    "category_id": 38,
+    "name": "Liponema brevicorne"
+  },
+  {
+    "yolo_id": 38,
+    "category_id": 39,
+    "name": "Lithodidae"
+  },
+  {
+    "yolo_id": 39,
+    "category_id": 40,
+    "name": "Mediaster aequalis"
+  },
+  {
+    "yolo_id": 40,
+    "category_id": 41,
+    "name": "Merluccius productus"
+  },
+  {
+    "yolo_id": 41,
+    "category_id": 42,
+    "name": "Metridium farcimen"
+  },
+  {
+    "yolo_id": 42,
+    "category_id": 43,
+    "name": "Microstomus pacificus"
+  },
+  {
+    "yolo_id": 43,
+    "category_id": 44,
+    "name": "Munidopsis"
+  },
+  {
+    "yolo_id": 44,
+    "category_id": 45,
+    "name": "Munnopsidae"
+  },
+  {
+    "yolo_id": 45,
+    "category_id": 46,
+    "name": "Mycale"
+  },
+  {
+    "yolo_id": 46,
+    "category_id": 47,
+    "name": "Octopus rubescens"
+  },
+  {
+    "yolo_id": 47,
+    "category_id": 48,
+    "name": "Ophiacanthidae"
+  },
+  {
+    "yolo_id": 48,
+    "category_id": 49,
+    "name": "Ophiuroidea"
+  },
+  {
+    "yolo_id": 49,
+    "category_id": 50,
+    "name": "Paelopatides confundens"
+  },
+  {
+    "yolo_id": 50,
+    "category_id": 51,
+    "name": "Pandalus amplus"
+  },
+  {
+    "yolo_id": 51,
+    "category_id": 52,
+    "name": "Pandalus platyceros"
+  },
+  {
+    "yolo_id": 52,
+    "category_id": 53,
+    "name": "Pannychia moseleyi"
+  },
+  {
+    "yolo_id": 53,
+    "category_id": 54,
+    "name": "Paragorgia"
+  },
+  {
+    "yolo_id": 54,
+    "category_id": 55,
+    "name": "Paragorgia arborea"
+  },
+  {
+    "yolo_id": 55,
+    "category_id": 56,
+    "name": "Paralomis multispina"
+  },
+  {
+    "yolo_id": 56,
+    "category_id": 57,
+    "name": "Parastenella"
+  },
+  {
+    "yolo_id": 57,
+    "category_id": 58,
+    "name": "Peniagone"
+  },
+  {
+    "yolo_id": 58,
+    "category_id": 59,
+    "name": "Pennatula phosphorea"
+  },
+  {
+    "yolo_id": 59,
+    "category_id": 60,
+    "name": "Porifera"
+  },
+  {
+    "yolo_id": 60,
+    "category_id": 61,
+    "name": "Psathyrometra fragilis"
+  },
+  {
+    "yolo_id": 61,
+    "category_id": 62,
+    "name": "Psolus squamatus"
+  },
+  {
+    "yolo_id": 62,
+    "category_id": 63,
+    "name": "Ptychogastria polaris"
+  },
+  {
+    "yolo_id": 63,
+    "category_id": 64,
+    "name": "Pyrosoma atlanticum"
+  },
+  {
+    "yolo_id": 64,
+    "category_id": 65,
+    "name": "Rathbunaster californicus"
+  },
+  {
+    "yolo_id": 65,
+    "category_id": 66,
+    "name": "Scleractinia"
+  },
+  {
+    "yolo_id": 66,
+    "category_id": 67,
+    "name": "Scotoplanes"
+  },
+  {
+    "yolo_id": 67,
+    "category_id": 68,
+    "name": "Scotoplanes globosa"
+  },
+  {
+    "yolo_id": 68,
+    "category_id": 69,
+    "name": "Sebastes"
+  },
+  {
+    "yolo_id": 69,
+    "category_id": 70,
+    "name": "Sebastes diploproa"
+  },
+  {
+    "yolo_id": 70,
+    "category_id": 71,
+    "name": "Sebastolobus"
+  },
+  {
+    "yolo_id": 71,
+    "category_id": 72,
+    "name": "Serpulidae"
+  },
+  {
+    "yolo_id": 72,
+    "category_id": 73,
+    "name": "Staurocalyptus"
+  },
+  {
+    "yolo_id": 73,
+    "category_id": 74,
+    "name": "Strongylocentrotus fragilis"
+  },
+  {
+    "yolo_id": 74,
+    "category_id": 75,
+    "name": "Terebellidae"
+  },
+  {
+    "yolo_id": 75,
+    "category_id": 76,
+    "name": "Tunicata"
+  },
+  {
+    "yolo_id": 76,
+    "category_id": 77,
+    "name": "Umbellula"
+  },
+  {
+    "yolo_id": 77,
+    "category_id": 78,
+    "name": "Vesicomyidae"
+  },
+  {
+    "yolo_id": 78,
+    "category_id": 79,
+    "name": "Zoantharia"
+  }
+]

@@ -1,0 +1,3046 @@
+{
+  "schema_version": 1,
+  "distance_mode": "edge_count",
+  "nodes": [
+    {
+      "id": "worms:1",
+      "parent": null,
+      "name": "Biota",
+      "rank": "superdomain",
+      "aphia_id": 1
+    },
+    {
+      "id": "worms:2",
+      "parent": "worms:1",
+      "name": "Animalia",
+      "rank": "kingdom",
+      "aphia_id": 2
+    },
+    {
+      "id": "worms:51",
+      "parent": "worms:2",
+      "name": "Mollusca",
+      "rank": "phylum",
+      "aphia_id": 51
+    },
+    {
+      "id": "worms:101",
+      "parent": "worms:51",
+      "name": "Gastropoda",
+      "rank": "class",
+      "aphia_id": 101
+    },
+    {
+      "id": "worms:105",
+      "parent": "worms:51",
+      "name": "Bivalvia",
+      "rank": "class",
+      "aphia_id": 105
+    },
+    {
+      "id": "worms:213",
+      "parent": "worms:387324",
+      "name": "Pectinidae",
+      "rank": "family",
+      "aphia_id": 213
+    },
+    {
+      "id": "worms:217",
+      "parent": "worms:105",
+      "name": "Venerida",
+      "rank": "order",
+      "aphia_id": 217
+    },
+    {
+      "id": "worms:558",
+      "parent": "worms:2",
+      "name": "Porifera",
+      "rank": "phylum",
+      "aphia_id": 558
+    },
+    {
+      "id": "worms:882",
+      "parent": "worms:2",
+      "name": "Annelida",
+      "rank": "phylum",
+      "aphia_id": 882
+    },
+    {
+      "id": "worms:883",
+      "parent": "worms:882",
+      "name": "Polychaeta",
+      "rank": "class",
+      "aphia_id": 883
+    },
+    {
+      "id": "worms:900",
+      "parent": "worms:883",
+      "name": "Terebellida",
+      "rank": "order",
+      "aphia_id": 900
+    },
+    {
+      "id": "worms:901",
+      "parent": "worms:883",
+      "name": "Sabellida",
+      "rank": "order",
+      "aphia_id": 901
+    },
+    {
+      "id": "worms:982",
+      "parent": "worms:900",
+      "name": "Terebellidae",
+      "rank": "family",
+      "aphia_id": 982
+    },
+    {
+      "id": "worms:988",
+      "parent": "worms:901",
+      "name": "Serpulidae",
+      "rank": "family",
+      "aphia_id": 988
+    },
+    {
+      "id": "worms:1065",
+      "parent": "worms:2",
+      "name": "Arthropoda",
+      "rank": "phylum",
+      "aphia_id": 1065
+    },
+    {
+      "id": "worms:1071",
+      "parent": "worms:1065",
+      "name": "Malacostraca",
+      "rank": "class",
+      "aphia_id": 1071
+    },
+    {
+      "id": "worms:1130",
+      "parent": "worms:1071",
+      "name": "Decapoda",
+      "rank": "order",
+      "aphia_id": 1130
+    },
+    {
+      "id": "worms:1131",
+      "parent": "worms:1071",
+      "name": "Isopoda",
+      "rank": "order",
+      "aphia_id": 1131
+    },
+    {
+      "id": "worms:1135",
+      "parent": "worms:1071",
+      "name": "Amphipoda",
+      "rank": "order",
+      "aphia_id": 1135
+    },
+    {
+      "id": "worms:1267",
+      "parent": "worms:2",
+      "name": "Cnidaria",
+      "rank": "phylum",
+      "aphia_id": 1267
+    },
+    {
+      "id": "worms:1337",
+      "parent": "worms:1267",
+      "name": "Hydrozoa",
+      "rank": "class",
+      "aphia_id": 1337
+    },
+    {
+      "id": "worms:1340",
+      "parent": "worms:1267",
+      "name": "Hexacorallia",
+      "rank": "class",
+      "aphia_id": 1340
+    },
+    {
+      "id": "worms:1341",
+      "parent": "worms:1267",
+      "name": "Octocorallia",
+      "rank": "class",
+      "aphia_id": 1341
+    },
+    {
+      "id": "worms:1360",
+      "parent": "worms:1340",
+      "name": "Actiniaria",
+      "rank": "order",
+      "aphia_id": 1360
+    },
+    {
+      "id": "worms:1361",
+      "parent": "worms:1340",
+      "name": "Ceriantharia",
+      "rank": "order",
+      "aphia_id": 1361
+    },
+    {
+      "id": "worms:1362",
+      "parent": "worms:1340",
+      "name": "Corallimorpharia",
+      "rank": "order",
+      "aphia_id": 1362
+    },
+    {
+      "id": "worms:1363",
+      "parent": "worms:1340",
+      "name": "Scleractinia",
+      "rank": "order",
+      "aphia_id": 1363
+    },
+    {
+      "id": "worms:1806",
+      "parent": "worms:2",
+      "name": "Echinodermata",
+      "rank": "phylum",
+      "aphia_id": 1806
+    },
+    {
+      "id": "worms:1821",
+      "parent": "worms:2",
+      "name": "Chordata",
+      "rank": "phylum",
+      "aphia_id": 1821
+    },
+    {
+      "id": "worms:10194",
+      "parent": "worms:1821",
+      "name": "Actinopterygii",
+      "rank": "gigaclass",
+      "aphia_id": 10194
+    },
+    {
+      "id": "worms:10313",
+      "parent": "worms:293496",
+      "name": "Gadiformes",
+      "rank": "order",
+      "aphia_id": 10313
+    },
+    {
+      "id": "worms:10331",
+      "parent": "worms:293496",
+      "name": "Pleuronectiformes",
+      "rank": "order",
+      "aphia_id": 10331
+    },
+    {
+      "id": "worms:11014",
+      "parent": "worms:293496",
+      "name": "Perciformes",
+      "rank": "order",
+      "aphia_id": 11014
+    },
+    {
+      "id": "worms:11707",
+      "parent": "worms:51",
+      "name": "Cephalopoda",
+      "rank": "class",
+      "aphia_id": 11707
+    },
+    {
+      "id": "worms:11718",
+      "parent": "worms:11707",
+      "name": "Octopoda",
+      "rank": "order",
+      "aphia_id": 11718
+    },
+    {
+      "id": "worms:11782",
+      "parent": "worms:11718",
+      "name": "Octopodidae",
+      "rank": "family",
+      "aphia_id": 11782
+    },
+    {
+      "id": "worms:16350",
+      "parent": "worms:1337",
+      "name": "Trachymedusae",
+      "rank": "order",
+      "aphia_id": 16350
+    },
+    {
+      "id": "worms:16842",
+      "parent": "worms:16350",
+      "name": "Rhopalonematidae",
+      "rank": "family",
+      "aphia_id": 16842
+    },
+    {
+      "id": "worms:22612",
+      "parent": "worms:558",
+      "name": "Hexactinellida",
+      "rank": "class",
+      "aphia_id": 22612
+    },
+    {
+      "id": "worms:22626",
+      "parent": "worms:146420",
+      "name": "Thaliacea",
+      "rank": "class",
+      "aphia_id": 22626
+    },
+    {
+      "id": "worms:22812",
+      "parent": "worms:16350",
+      "name": "Ptychogastriidae",
+      "rank": "family",
+      "aphia_id": 22812
+    },
+    {
+      "id": "worms:23140",
+      "parent": "worms:217",
+      "name": "Vesicomyidae",
+      "rank": "family",
+      "aphia_id": 23140
+    },
+    {
+      "id": "worms:100650",
+      "parent": "worms:1360",
+      "name": "Actinernidae",
+      "rank": "family",
+      "aphia_id": 100650
+    },
+    {
+      "id": "worms:100653",
+      "parent": "worms:1360",
+      "name": "Actiniidae",
+      "rank": "family",
+      "aphia_id": 100653
+    },
+    {
+      "id": "worms:100672",
+      "parent": "worms:1360",
+      "name": "Hormathiidae",
+      "rank": "family",
+      "aphia_id": 100672
+    },
+    {
+      "id": "worms:100677",
+      "parent": "worms:1360",
+      "name": "Liponematidae",
+      "rank": "family",
+      "aphia_id": 100677
+    },
+    {
+      "id": "worms:100678",
+      "parent": "worms:1360",
+      "name": "Metridiidae",
+      "rank": "family",
+      "aphia_id": 100678
+    },
+    {
+      "id": "worms:100685",
+      "parent": "worms:1362",
+      "name": "Corallimorphidae",
+      "rank": "family",
+      "aphia_id": 100685
+    },
+    {
+      "id": "worms:100691",
+      "parent": "worms:100650",
+      "name": "Actinernus",
+      "rank": "genus",
+      "aphia_id": 100691
+    },
+    {
+      "id": "worms:100769",
+      "parent": "worms:100677",
+      "name": "Liponema",
+      "rank": "genus",
+      "aphia_id": 100769
+    },
+    {
+      "id": "worms:100770",
+      "parent": "worms:100678",
+      "name": "Metridium",
+      "rank": "genus",
+      "aphia_id": 100770
+    },
+    {
+      "id": "worms:100784",
+      "parent": "worms:100685",
+      "name": "Corallimorphus",
+      "rank": "genus",
+      "aphia_id": 100784
+    },
+    {
+      "id": "worms:106674",
+      "parent": "worms:1130",
+      "name": "Caridea",
+      "rank": "infraorder",
+      "aphia_id": 106674
+    },
+    {
+      "id": "worms:106737",
+      "parent": "worms:1130",
+      "name": "Lithodidae",
+      "rank": "family",
+      "aphia_id": 106737
+    },
+    {
+      "id": "worms:106789",
+      "parent": "worms:106674",
+      "name": "Pandalidae",
+      "rank": "family",
+      "aphia_id": 106789
+    },
+    {
+      "id": "worms:106836",
+      "parent": "worms:562642",
+      "name": "Munidopsis",
+      "rank": "genus",
+      "aphia_id": 106836
+    },
+    {
+      "id": "worms:106848",
+      "parent": "worms:106737",
+      "name": "Paralomis",
+      "rank": "genus",
+      "aphia_id": 106848
+    },
+    {
+      "id": "worms:106898",
+      "parent": "worms:368557",
+      "name": "Chionoecetes",
+      "rank": "genus",
+      "aphia_id": 106898
+    },
+    {
+      "id": "worms:107042",
+      "parent": "worms:106789",
+      "name": "Heterocarpus",
+      "rank": "genus",
+      "aphia_id": 107042
+    },
+    {
+      "id": "worms:107044",
+      "parent": "worms:106789",
+      "name": "Pandalus",
+      "rank": "genus",
+      "aphia_id": 107044
+    },
+    {
+      "id": "worms:117209",
+      "parent": "worms:22812",
+      "name": "Ptychogastria",
+      "rank": "genus",
+      "aphia_id": 117209
+    },
+    {
+      "id": "worms:117846",
+      "parent": "worms:117209",
+      "name": "Ptychogastria polaris",
+      "rank": "species",
+      "aphia_id": 117846
+    },
+    {
+      "id": "worms:118264",
+      "parent": "worms:1131",
+      "name": "Munnopsidae",
+      "rank": "family",
+      "aphia_id": 118264
+    },
+    {
+      "id": "worms:123080",
+      "parent": "worms:1806",
+      "name": "Asteroidea",
+      "rank": "class",
+      "aphia_id": 123080
+    },
+    {
+      "id": "worms:123081",
+      "parent": "worms:1806",
+      "name": "Crinoidea",
+      "rank": "class",
+      "aphia_id": 123081
+    },
+    {
+      "id": "worms:123082",
+      "parent": "worms:1806",
+      "name": "Echinoidea",
+      "rank": "class",
+      "aphia_id": 123082
+    },
+    {
+      "id": "worms:123083",
+      "parent": "worms:1806",
+      "name": "Holothuroidea",
+      "rank": "class",
+      "aphia_id": 123083
+    },
+    {
+      "id": "worms:123084",
+      "parent": "worms:1806",
+      "name": "Ophiuroidea",
+      "rank": "class",
+      "aphia_id": 123084
+    },
+    {
+      "id": "worms:123085",
+      "parent": "worms:123080",
+      "name": "Brisingida",
+      "rank": "order",
+      "aphia_id": 123085
+    },
+    {
+      "id": "worms:123086",
+      "parent": "worms:123080",
+      "name": "Forcipulatida",
+      "rank": "order",
+      "aphia_id": 123086
+    },
+    {
+      "id": "worms:123090",
+      "parent": "worms:123080",
+      "name": "Valvatida",
+      "rank": "order",
+      "aphia_id": 123090
+    },
+    {
+      "id": "worms:123093",
+      "parent": "worms:123081",
+      "name": "Comatulida",
+      "rank": "order",
+      "aphia_id": 123093
+    },
+    {
+      "id": "worms:123111",
+      "parent": "worms:123083",
+      "name": "Dendrochirotida",
+      "rank": "order",
+      "aphia_id": 123111
+    },
+    {
+      "id": "worms:123112",
+      "parent": "worms:123083",
+      "name": "Elasipodida",
+      "rank": "order",
+      "aphia_id": 123112
+    },
+    {
+      "id": "worms:123121",
+      "parent": "worms:123086",
+      "name": "Asteriidae",
+      "rank": "family",
+      "aphia_id": 123121
+    },
+    {
+      "id": "worms:123135",
+      "parent": "worms:123090",
+      "name": "Goniasteridae",
+      "rank": "family",
+      "aphia_id": 123135
+    },
+    {
+      "id": "worms:123148",
+      "parent": "worms:123093",
+      "name": "Antedonidae",
+      "rank": "family",
+      "aphia_id": 123148
+    },
+    {
+      "id": "worms:123161",
+      "parent": "worms:510518",
+      "name": "Strongylocentrotidae",
+      "rank": "family",
+      "aphia_id": 123161
+    },
+    {
+      "id": "worms:123184",
+      "parent": "worms:1036229",
+      "name": "Stichopodidae",
+      "rank": "family",
+      "aphia_id": 123184
+    },
+    {
+      "id": "worms:123185",
+      "parent": "worms:1036229",
+      "name": "Synallactidae",
+      "rank": "family",
+      "aphia_id": 123185
+    },
+    {
+      "id": "worms:123187",
+      "parent": "worms:123111",
+      "name": "Cucumariidae",
+      "rank": "family",
+      "aphia_id": 123187
+    },
+    {
+      "id": "worms:123189",
+      "parent": "worms:123111",
+      "name": "Psolidae",
+      "rank": "family",
+      "aphia_id": 123189
+    },
+    {
+      "id": "worms:123191",
+      "parent": "worms:123112",
+      "name": "Elpidiidae",
+      "rank": "family",
+      "aphia_id": 123191
+    },
+    {
+      "id": "worms:123192",
+      "parent": "worms:123112",
+      "name": "Laetmogonidae",
+      "rank": "family",
+      "aphia_id": 123192
+    },
+    {
+      "id": "worms:123204",
+      "parent": "worms:1062662",
+      "name": "Ophiacanthidae",
+      "rank": "family",
+      "aphia_id": 123204
+    },
+    {
+      "id": "worms:123297",
+      "parent": "worms:123135",
+      "name": "Hippasteria",
+      "rank": "genus",
+      "aphia_id": 123297
+    },
+    {
+      "id": "worms:123298",
+      "parent": "worms:123135",
+      "name": "Mediaster",
+      "rank": "genus",
+      "aphia_id": 123298
+    },
+    {
+      "id": "worms:123390",
+      "parent": "worms:123161",
+      "name": "Strongylocentrotus",
+      "rank": "genus",
+      "aphia_id": 123390
+    },
+    {
+      "id": "worms:123466",
+      "parent": "worms:123185",
+      "name": "Paelopatides",
+      "rank": "genus",
+      "aphia_id": 123466
+    },
+    {
+      "id": "worms:123475",
+      "parent": "worms:123187",
+      "name": "Abyssocucumis",
+      "rank": "genus",
+      "aphia_id": 123475
+    },
+    {
+      "id": "worms:123512",
+      "parent": "worms:123191",
+      "name": "Elpidia",
+      "rank": "genus",
+      "aphia_id": 123512
+    },
+    {
+      "id": "worms:123515",
+      "parent": "worms:123191",
+      "name": "Peniagone",
+      "rank": "genus",
+      "aphia_id": 123515
+    },
+    {
+      "id": "worms:123520",
+      "parent": "worms:123191",
+      "name": "Scotoplanes",
+      "rank": "genus",
+      "aphia_id": 123520
+    },
+    {
+      "id": "worms:123525",
+      "parent": "worms:123192",
+      "name": "Pannychia",
+      "rank": "genus",
+      "aphia_id": 123525
+    },
+    {
+      "id": "worms:124597",
+      "parent": "worms:123475",
+      "name": "Abyssocucumis abyssorum",
+      "rank": "species",
+      "aphia_id": 124597
+    },
+    {
+      "id": "worms:124713",
+      "parent": "worms:146121",
+      "name": "Psolus squamatus",
+      "rank": "species",
+      "aphia_id": 124713
+    },
+    {
+      "id": "worms:125269",
+      "parent": "worms:1609357",
+      "name": "Alcyoniidae",
+      "rank": "family",
+      "aphia_id": 125269
+    },
+    {
+      "id": "worms:125276",
+      "parent": "worms:1609357",
+      "name": "Isididae",
+      "rank": "family",
+      "aphia_id": 125276
+    },
+    {
+      "id": "worms:125278",
+      "parent": "worms:1609355",
+      "name": "Primnoidae",
+      "rank": "family",
+      "aphia_id": 125278
+    },
+    {
+      "id": "worms:125280",
+      "parent": "worms:1609355",
+      "name": "Coralliidae",
+      "rank": "family",
+      "aphia_id": 125280
+    },
+    {
+      "id": "worms:125305",
+      "parent": "worms:1544106",
+      "name": "Isidella",
+      "rank": "genus",
+      "aphia_id": 125305
+    },
+    {
+      "id": "worms:125306",
+      "parent": "worms:1544106",
+      "name": "Keratoisis",
+      "rank": "genus",
+      "aphia_id": 125306
+    },
+    {
+      "id": "worms:125326",
+      "parent": "worms:125280",
+      "name": "Paragorgia",
+      "rank": "genus",
+      "aphia_id": 125326
+    },
+    {
+      "id": "worms:125418",
+      "parent": "worms:125326",
+      "name": "Paragorgia arborea",
+      "rank": "species",
+      "aphia_id": 125418
+    },
+    {
+      "id": "worms:125473",
+      "parent": "worms:10313",
+      "name": "Merlucciidae",
+      "rank": "family",
+      "aphia_id": 125473
+    },
+    {
+      "id": "worms:125579",
+      "parent": "worms:10331",
+      "name": "Pleuronectidae",
+      "rank": "family",
+      "aphia_id": 125579
+    },
+    {
+      "id": "worms:125596",
+      "parent": "worms:11014",
+      "name": "Sebastidae",
+      "rank": "family",
+      "aphia_id": 125596
+    },
+    {
+      "id": "worms:125762",
+      "parent": "worms:125473",
+      "name": "Merluccius",
+      "rank": "genus",
+      "aphia_id": 125762
+    },
+    {
+      "id": "worms:126118",
+      "parent": "worms:125579",
+      "name": "Microstomus",
+      "rank": "genus",
+      "aphia_id": 126118
+    },
+    {
+      "id": "worms:126175",
+      "parent": "worms:125596",
+      "name": "Sebastes",
+      "rank": "genus",
+      "aphia_id": 126175
+    },
+    {
+      "id": "worms:128481",
+      "parent": "worms:1609355",
+      "name": "Funiculinidae",
+      "rank": "family",
+      "aphia_id": 128481
+    },
+    {
+      "id": "worms:128484",
+      "parent": "worms:1609355",
+      "name": "Pennatulidae",
+      "rank": "family",
+      "aphia_id": 128484
+    },
+    {
+      "id": "worms:128488",
+      "parent": "worms:1609355",
+      "name": "Virgulariidae",
+      "rank": "family",
+      "aphia_id": 128488
+    },
+    {
+      "id": "worms:128490",
+      "parent": "worms:128481",
+      "name": "Funiculina",
+      "rank": "genus",
+      "aphia_id": 128490
+    },
+    {
+      "id": "worms:128495",
+      "parent": "worms:128484",
+      "name": "Pennatula",
+      "rank": "genus",
+      "aphia_id": 128495
+    },
+    {
+      "id": "worms:128517",
+      "parent": "worms:128495",
+      "name": "Pennatula phosphorea",
+      "rank": "species",
+      "aphia_id": 128517
+    },
+    {
+      "id": "worms:131599",
+      "parent": "worms:164811",
+      "name": "Poecilosclerida",
+      "rank": "order",
+      "aphia_id": 131599
+    },
+    {
+      "id": "worms:131644",
+      "parent": "worms:131599",
+      "name": "Cladorhizidae",
+      "rank": "family",
+      "aphia_id": 131644
+    },
+    {
+      "id": "worms:131649",
+      "parent": "worms:131599",
+      "name": "Mycalidae",
+      "rank": "family",
+      "aphia_id": 131649
+    },
+    {
+      "id": "worms:131686",
+      "parent": "worms:605841",
+      "name": "Aphrocallistidae",
+      "rank": "family",
+      "aphia_id": 131686
+    },
+    {
+      "id": "worms:131689",
+      "parent": "worms:605841",
+      "name": "Farreidae",
+      "rank": "family",
+      "aphia_id": 131689
+    },
+    {
+      "id": "worms:131694",
+      "parent": "worms:171834",
+      "name": "Rossellidae",
+      "rank": "family",
+      "aphia_id": 131694
+    },
+    {
+      "id": "worms:131893",
+      "parent": "worms:131644",
+      "name": "Asbestopluma",
+      "rank": "genus",
+      "aphia_id": 131893
+    },
+    {
+      "id": "worms:131907",
+      "parent": "worms:131649",
+      "name": "Mycale",
+      "rank": "genus",
+      "aphia_id": 131907
+    },
+    {
+      "id": "worms:132107",
+      "parent": "worms:131689",
+      "name": "Farrea",
+      "rank": "genus",
+      "aphia_id": 132107
+    },
+    {
+      "id": "worms:137213",
+      "parent": "worms:22626",
+      "name": "Pyrosomatida",
+      "rank": "order",
+      "aphia_id": 137213
+    },
+    {
+      "id": "worms:137216",
+      "parent": "worms:137213",
+      "name": "Pyrosomatidae",
+      "rank": "family",
+      "aphia_id": 137216
+    },
+    {
+      "id": "worms:137224",
+      "parent": "worms:137216",
+      "name": "Pyrosoma",
+      "rank": "genus",
+      "aphia_id": 137224
+    },
+    {
+      "id": "worms:137250",
+      "parent": "worms:137224",
+      "name": "Pyrosoma atlanticum",
+      "rank": "species",
+      "aphia_id": 137250
+    },
+    {
+      "id": "worms:138268",
+      "parent": "worms:11782",
+      "name": "Octopus",
+      "rank": "genus",
+      "aphia_id": 138268
+    },
+    {
+      "id": "worms:138318",
+      "parent": "worms:213",
+      "name": "Delectopecten",
+      "rank": "genus",
+      "aphia_id": 138318
+    },
+    {
+      "id": "worms:146121",
+      "parent": "worms:123189",
+      "name": "Psolus",
+      "rank": "genus",
+      "aphia_id": 146121
+    },
+    {
+      "id": "worms:146420",
+      "parent": "worms:1821",
+      "name": "Tunicata",
+      "rank": "subphylum",
+      "aphia_id": 146420
+    },
+    {
+      "id": "worms:146953",
+      "parent": "worms:125269",
+      "name": "Gersemia",
+      "rank": "genus",
+      "aphia_id": 146953
+    },
+    {
+      "id": "worms:148759",
+      "parent": "worms:123466",
+      "name": "Paelopatides confundens",
+      "rank": "species",
+      "aphia_id": 148759
+    },
+    {
+      "id": "worms:148773",
+      "parent": "worms:123520",
+      "name": "Scotoplanes globosa",
+      "rank": "species",
+      "aphia_id": 148773
+    },
+    {
+      "id": "worms:163752",
+      "parent": "worms:123093",
+      "name": "Zenometridae",
+      "rank": "family",
+      "aphia_id": 163752
+    },
+    {
+      "id": "worms:164811",
+      "parent": "worms:558",
+      "name": "Demospongiae",
+      "rank": "class",
+      "aphia_id": 164811
+    },
+    {
+      "id": "worms:171634",
+      "parent": "worms:131686",
+      "name": "Heterochone",
+      "rank": "genus",
+      "aphia_id": 171634
+    },
+    {
+      "id": "worms:171636",
+      "parent": "worms:171634",
+      "name": "Heterochone calyx",
+      "rank": "species",
+      "aphia_id": 171636
+    },
+    {
+      "id": "worms:171834",
+      "parent": "worms:22612",
+      "name": "Lyssacinosida",
+      "rank": "order",
+      "aphia_id": 171834
+    },
+    {
+      "id": "worms:171966",
+      "parent": "worms:131694",
+      "name": "Acanthascus",
+      "rank": "genus",
+      "aphia_id": 171966
+    },
+    {
+      "id": "worms:171991",
+      "parent": "worms:171966",
+      "name": "Acanthascus (Staurocalyptus)",
+      "rank": "subgenus",
+      "aphia_id": 171991
+    },
+    {
+      "id": "worms:173124",
+      "parent": "worms:100653",
+      "name": "Isosicyonis",
+      "rank": "genus",
+      "aphia_id": 173124
+    },
+    {
+      "id": "worms:173810",
+      "parent": "worms:123148",
+      "name": "Florometra",
+      "rank": "genus",
+      "aphia_id": 173810
+    },
+    {
+      "id": "worms:173875",
+      "parent": "worms:163752",
+      "name": "Psathyrometra",
+      "rank": "genus",
+      "aphia_id": 173875
+    },
+    {
+      "id": "worms:174738",
+      "parent": "worms:16842",
+      "name": "Benthocodon",
+      "rank": "genus",
+      "aphia_id": 174738
+    },
+    {
+      "id": "worms:196143",
+      "parent": "worms:1130",
+      "name": "Epialtidae",
+      "rank": "family",
+      "aphia_id": 196143
+    },
+    {
+      "id": "worms:241373",
+      "parent": "worms:123184",
+      "name": "Apostichopus",
+      "rank": "genus",
+      "aphia_id": 241373
+    },
+    {
+      "id": "worms:241954",
+      "parent": "worms:123525",
+      "name": "Pannychia moseleyi",
+      "rank": "species",
+      "aphia_id": 241954
+    },
+    {
+      "id": "worms:242160",
+      "parent": "worms:123298",
+      "name": "Mediaster aequalis",
+      "rank": "species",
+      "aphia_id": 242160
+    },
+    {
+      "id": "worms:254843",
+      "parent": "worms:123121",
+      "name": "Rathbunaster",
+      "rank": "genus",
+      "aphia_id": 254843
+    },
+    {
+      "id": "worms:254844",
+      "parent": "worms:254843",
+      "name": "Rathbunaster californicus",
+      "rank": "species",
+      "aphia_id": 254844
+    },
+    {
+      "id": "worms:267189",
+      "parent": "worms:128488",
+      "name": "Acanthoptilum",
+      "rank": "genus",
+      "aphia_id": 267189
+    },
+    {
+      "id": "worms:267700",
+      "parent": "worms:125278",
+      "name": "Parastenella",
+      "rank": "genus",
+      "aphia_id": 267700
+    },
+    {
+      "id": "worms:270859",
+      "parent": "worms:125596",
+      "name": "Sebastolobus",
+      "rank": "genus",
+      "aphia_id": 270859
+    },
+    {
+      "id": "worms:272458",
+      "parent": "worms:125762",
+      "name": "Merluccius productus",
+      "rank": "species",
+      "aphia_id": 272458
+    },
+    {
+      "id": "worms:274294",
+      "parent": "worms:126118",
+      "name": "Microstomus pacificus",
+      "rank": "species",
+      "aphia_id": 274294
+    },
+    {
+      "id": "worms:274787",
+      "parent": "worms:126175",
+      "name": "Sebastes diploproa",
+      "rank": "species",
+      "aphia_id": 274787
+    },
+    {
+      "id": "worms:283704",
+      "parent": "worms:100770",
+      "name": "Metridium farcimen",
+      "rank": "species",
+      "aphia_id": 283704
+    },
+    {
+      "id": "worms:283830",
+      "parent": "worms:100784",
+      "name": "Corallimorphus pilatus",
+      "rank": "species",
+      "aphia_id": 283830
+    },
+    {
+      "id": "worms:293496",
+      "parent": "worms:10194",
+      "name": "Teleostei",
+      "rank": "class",
+      "aphia_id": 293496
+    },
+    {
+      "id": "worms:342023",
+      "parent": "worms:138268",
+      "name": "Octopus rubescens",
+      "rank": "species",
+      "aphia_id": 342023
+    },
+    {
+      "id": "worms:345446",
+      "parent": "worms:125280",
+      "name": "Heteropolypus",
+      "rank": "genus",
+      "aphia_id": 345446
+    },
+    {
+      "id": "worms:368557",
+      "parent": "worms:1130",
+      "name": "Oregoniidae",
+      "rank": "family",
+      "aphia_id": 368557
+    },
+    {
+      "id": "worms:378131",
+      "parent": "worms:106848",
+      "name": "Paralomis multispina",
+      "rank": "species",
+      "aphia_id": 378131
+    },
+    {
+      "id": "worms:387324",
+      "parent": "worms:105",
+      "name": "Pectinida",
+      "rank": "order",
+      "aphia_id": 387324
+    },
+    {
+      "id": "worms:423632",
+      "parent": "worms:107044",
+      "name": "Pandalus platyceros",
+      "rank": "species",
+      "aphia_id": 423632
+    },
+    {
+      "id": "worms:430552",
+      "parent": "worms:173875",
+      "name": "Psathyrometra fragilis",
+      "rank": "species",
+      "aphia_id": 430552
+    },
+    {
+      "id": "worms:439300",
+      "parent": "worms:196143",
+      "name": "Chorilia",
+      "rank": "genus",
+      "aphia_id": 439300
+    },
+    {
+      "id": "worms:441520",
+      "parent": "worms:439300",
+      "name": "Chorilia longipes",
+      "rank": "species",
+      "aphia_id": 441520
+    },
+    {
+      "id": "worms:442165",
+      "parent": "worms:106898",
+      "name": "Chionoecetes tanneri",
+      "rank": "species",
+      "aphia_id": 442165
+    },
+    {
+      "id": "worms:510518",
+      "parent": "worms:123082",
+      "name": "Camarodonta",
+      "rank": "order",
+      "aphia_id": 510518
+    },
+    {
+      "id": "worms:529431",
+      "parent": "worms:241373",
+      "name": "Apostichopus leukothele",
+      "rank": "species",
+      "aphia_id": 529431
+    },
+    {
+      "id": "worms:562642",
+      "parent": "worms:1130",
+      "name": "Munidopsidae",
+      "rank": "family",
+      "aphia_id": 562642
+    },
+    {
+      "id": "worms:569742",
+      "parent": "worms:123390",
+      "name": "Strongylocentrotus fragilis",
+      "rank": "species",
+      "aphia_id": 569742
+    },
+    {
+      "id": "worms:582522",
+      "parent": "worms:125305",
+      "name": "Isidella tentaculum",
+      "rank": "species",
+      "aphia_id": 582522
+    },
+    {
+      "id": "worms:593074",
+      "parent": "worms:100769",
+      "name": "Liponema brevicorne",
+      "rank": "species",
+      "aphia_id": 593074
+    },
+    {
+      "id": "worms:605841",
+      "parent": "worms:22612",
+      "name": "Sceptrulophora",
+      "rank": "order",
+      "aphia_id": 605841
+    },
+    {
+      "id": "worms:607338",
+      "parent": "worms:1340",
+      "name": "Zoantharia",
+      "rank": "order",
+      "aphia_id": 607338
+    },
+    {
+      "id": "worms:714272",
+      "parent": "worms:173810",
+      "name": "Florometra serratissima",
+      "rank": "species",
+      "aphia_id": 714272
+    },
+    {
+      "id": "worms:724715",
+      "parent": "worms:345446",
+      "name": "Heteropolypus ritteri",
+      "rank": "species",
+      "aphia_id": 724715
+    },
+    {
+      "id": "worms:759744",
+      "parent": "worms:131893",
+      "name": "Asbestopluma (Asbestopluma) monticola",
+      "rank": "species",
+      "aphia_id": 759744
+    },
+    {
+      "id": "worms:944595",
+      "parent": "worms:146953",
+      "name": "Gersemia juliepackardae",
+      "rank": "species",
+      "aphia_id": 944595
+    },
+    {
+      "id": "worms:1036229",
+      "parent": "worms:123083",
+      "name": "Synallactida",
+      "rank": "order",
+      "aphia_id": 1036229
+    },
+    {
+      "id": "worms:1062662",
+      "parent": "worms:123084",
+      "name": "Ophiacanthida",
+      "rank": "order",
+      "aphia_id": 1062662
+    },
+    {
+      "id": "worms:1337980",
+      "parent": "worms:107044",
+      "name": "Pandalus amplus",
+      "rank": "species",
+      "aphia_id": 1337980
+    },
+    {
+      "id": "worms:1417788",
+      "parent": "worms:174738",
+      "name": "Benthocodon pedunculatus",
+      "rank": "species",
+      "aphia_id": 1417788
+    },
+    {
+      "id": "worms:1544106",
+      "parent": "worms:1609355",
+      "name": "Keratoisididae",
+      "rank": "family",
+      "aphia_id": 1544106
+    },
+    {
+      "id": "worms:1609355",
+      "parent": "worms:1341",
+      "name": "Scleralcyonacea",
+      "rank": "order",
+      "aphia_id": 1609355
+    },
+    {
+      "id": "worms:1609357",
+      "parent": "worms:1341",
+      "name": "Malacalcyonacea",
+      "rank": "order",
+      "aphia_id": 1609357
+    },
+    {
+      "id": "worms:1757986",
+      "parent": "worms:1758274",
+      "name": "Umbellula",
+      "rank": "genus",
+      "aphia_id": 1757986
+    },
+    {
+      "id": "worms:1758274",
+      "parent": "worms:1609355",
+      "name": "Umbellulidae",
+      "rank": "family",
+      "aphia_id": 1758274
+    }
+  ],
+  "classes": [
+    {
+      "class_id": 0,
+      "name": "Abyssocucumis abyssorum",
+      "node_id": "worms:124597",
+      "source_category_id": 1,
+      "accepted_name": "Abyssocucumis abyssorum",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 1,
+      "name": "Acanthascinae",
+      "node_id": "worms:131694",
+      "source_category_id": 2,
+      "accepted_name": "Rossellidae",
+      "accepted_rank": "family"
+    },
+    {
+      "class_id": 2,
+      "name": "Acanthoptilum",
+      "node_id": "worms:267189",
+      "source_category_id": 3,
+      "accepted_name": "Acanthoptilum",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 3,
+      "name": "Actinernus",
+      "node_id": "worms:100691",
+      "source_category_id": 4,
+      "accepted_name": "Actinernus",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 4,
+      "name": "Actiniaria",
+      "node_id": "worms:1360",
+      "source_category_id": 5,
+      "accepted_name": "Actiniaria",
+      "accepted_rank": "order"
+    },
+    {
+      "class_id": 5,
+      "name": "Actinopterygii",
+      "node_id": "worms:10194",
+      "source_category_id": 6,
+      "accepted_name": "Actinopterygii",
+      "accepted_rank": "gigaclass"
+    },
+    {
+      "class_id": 6,
+      "name": "Amphipoda",
+      "node_id": "worms:1135",
+      "source_category_id": 7,
+      "accepted_name": "Amphipoda",
+      "accepted_rank": "order"
+    },
+    {
+      "class_id": 7,
+      "name": "Apostichopus leukothele",
+      "node_id": "worms:529431",
+      "source_category_id": 8,
+      "accepted_name": "Apostichopus leukothele",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 8,
+      "name": "Asbestopluma",
+      "node_id": "worms:131893",
+      "source_category_id": 9,
+      "accepted_name": "Asbestopluma",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 9,
+      "name": "Asbestopluma monticola",
+      "node_id": "worms:759744",
+      "source_category_id": 10,
+      "accepted_name": "Asbestopluma (Asbestopluma) monticola",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 10,
+      "name": "Asteroidea",
+      "node_id": "worms:123080",
+      "source_category_id": 11,
+      "accepted_name": "Asteroidea",
+      "accepted_rank": "class"
+    },
+    {
+      "class_id": 11,
+      "name": "Benthocodon pedunculata",
+      "node_id": "worms:1417788",
+      "source_category_id": 12,
+      "accepted_name": "Benthocodon pedunculatus",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 12,
+      "name": "Brisingida",
+      "node_id": "worms:123085",
+      "source_category_id": 13,
+      "accepted_name": "Brisingida",
+      "accepted_rank": "order"
+    },
+    {
+      "class_id": 13,
+      "name": "Caridea",
+      "node_id": "worms:106674",
+      "source_category_id": 14,
+      "accepted_name": "Caridea",
+      "accepted_rank": "infraorder"
+    },
+    {
+      "class_id": 14,
+      "name": "Ceriantharia",
+      "node_id": "worms:1361",
+      "source_category_id": 15,
+      "accepted_name": "Ceriantharia",
+      "accepted_rank": "order"
+    },
+    {
+      "class_id": 15,
+      "name": "Chionoecetes tanneri",
+      "node_id": "worms:442165",
+      "source_category_id": 16,
+      "accepted_name": "Chionoecetes tanneri",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 16,
+      "name": "Chorilia longipes",
+      "node_id": "worms:441520",
+      "source_category_id": 17,
+      "accepted_name": "Chorilia longipes",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 17,
+      "name": "Corallimorphus pilatus",
+      "node_id": "worms:283830",
+      "source_category_id": 18,
+      "accepted_name": "Corallimorphus pilatus",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 18,
+      "name": "Crinoidea",
+      "node_id": "worms:123081",
+      "source_category_id": 19,
+      "accepted_name": "Crinoidea",
+      "accepted_rank": "class"
+    },
+    {
+      "class_id": 19,
+      "name": "Delectopecten",
+      "node_id": "worms:138318",
+      "source_category_id": 20,
+      "accepted_name": "Delectopecten",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 20,
+      "name": "Elpidia",
+      "node_id": "worms:123512",
+      "source_category_id": 21,
+      "accepted_name": "Elpidia",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 21,
+      "name": "Farrea",
+      "node_id": "worms:132107",
+      "source_category_id": 22,
+      "accepted_name": "Farrea",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 22,
+      "name": "Florometra serratissima",
+      "node_id": "worms:714272",
+      "source_category_id": 23,
+      "accepted_name": "Florometra serratissima",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 23,
+      "name": "Funiculina",
+      "node_id": "worms:128490",
+      "source_category_id": 24,
+      "accepted_name": "Funiculina",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 24,
+      "name": "Gastropoda",
+      "node_id": "worms:101",
+      "source_category_id": 25,
+      "accepted_name": "Gastropoda",
+      "accepted_rank": "class"
+    },
+    {
+      "class_id": 25,
+      "name": "Gersemia juliepackardae",
+      "node_id": "worms:944595",
+      "source_category_id": 26,
+      "accepted_name": "Gersemia juliepackardae",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 26,
+      "name": "Heterocarpus",
+      "node_id": "worms:107042",
+      "source_category_id": 27,
+      "accepted_name": "Heterocarpus",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 27,
+      "name": "Heterochone calyx",
+      "node_id": "worms:171636",
+      "source_category_id": 28,
+      "accepted_name": "Heterochone calyx",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 28,
+      "name": "Heteropolypus ritteri",
+      "node_id": "worms:724715",
+      "source_category_id": 29,
+      "accepted_name": "Heteropolypus ritteri",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 29,
+      "name": "Hexactinellida",
+      "node_id": "worms:22612",
+      "source_category_id": 30,
+      "accepted_name": "Hexactinellida",
+      "accepted_rank": "class"
+    },
+    {
+      "class_id": 30,
+      "name": "Hippasteria",
+      "node_id": "worms:123297",
+      "source_category_id": 31,
+      "accepted_name": "Hippasteria",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 31,
+      "name": "Holothuroidea",
+      "node_id": "worms:123083",
+      "source_category_id": 32,
+      "accepted_name": "Holothuroidea",
+      "accepted_rank": "class"
+    },
+    {
+      "class_id": 32,
+      "name": "Hormathiidae",
+      "node_id": "worms:100672",
+      "source_category_id": 33,
+      "accepted_name": "Hormathiidae",
+      "accepted_rank": "family"
+    },
+    {
+      "class_id": 33,
+      "name": "Isidella tentaculum",
+      "node_id": "worms:582522",
+      "source_category_id": 34,
+      "accepted_name": "Isidella tentaculum",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 34,
+      "name": "Isididae",
+      "node_id": "worms:125276",
+      "source_category_id": 35,
+      "accepted_name": "Isididae",
+      "accepted_rank": "family"
+    },
+    {
+      "class_id": 35,
+      "name": "Isosicyonis",
+      "node_id": "worms:173124",
+      "source_category_id": 36,
+      "accepted_name": "Isosicyonis",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 36,
+      "name": "Keratoisis",
+      "node_id": "worms:125306",
+      "source_category_id": 37,
+      "accepted_name": "Keratoisis",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 37,
+      "name": "Liponema brevicorne",
+      "node_id": "worms:593074",
+      "source_category_id": 38,
+      "accepted_name": "Liponema brevicorne",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 38,
+      "name": "Lithodidae",
+      "node_id": "worms:106737",
+      "source_category_id": 39,
+      "accepted_name": "Lithodidae",
+      "accepted_rank": "family"
+    },
+    {
+      "class_id": 39,
+      "name": "Mediaster aequalis",
+      "node_id": "worms:242160",
+      "source_category_id": 40,
+      "accepted_name": "Mediaster aequalis",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 40,
+      "name": "Merluccius productus",
+      "node_id": "worms:272458",
+      "source_category_id": 41,
+      "accepted_name": "Merluccius productus",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 41,
+      "name": "Metridium farcimen",
+      "node_id": "worms:283704",
+      "source_category_id": 42,
+      "accepted_name": "Metridium farcimen",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 42,
+      "name": "Microstomus pacificus",
+      "node_id": "worms:274294",
+      "source_category_id": 43,
+      "accepted_name": "Microstomus pacificus",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 43,
+      "name": "Munidopsis",
+      "node_id": "worms:106836",
+      "source_category_id": 44,
+      "accepted_name": "Munidopsis",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 44,
+      "name": "Munnopsidae",
+      "node_id": "worms:118264",
+      "source_category_id": 45,
+      "accepted_name": "Munnopsidae",
+      "accepted_rank": "family"
+    },
+    {
+      "class_id": 45,
+      "name": "Mycale",
+      "node_id": "worms:131907",
+      "source_category_id": 46,
+      "accepted_name": "Mycale",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 46,
+      "name": "Octopus rubescens",
+      "node_id": "worms:342023",
+      "source_category_id": 47,
+      "accepted_name": "Octopus rubescens",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 47,
+      "name": "Ophiacanthidae",
+      "node_id": "worms:123204",
+      "source_category_id": 48,
+      "accepted_name": "Ophiacanthidae",
+      "accepted_rank": "family"
+    },
+    {
+      "class_id": 48,
+      "name": "Ophiuroidea",
+      "node_id": "worms:123084",
+      "source_category_id": 49,
+      "accepted_name": "Ophiuroidea",
+      "accepted_rank": "class"
+    },
+    {
+      "class_id": 49,
+      "name": "Paelopatides confundens",
+      "node_id": "worms:148759",
+      "source_category_id": 50,
+      "accepted_name": "Paelopatides confundens",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 50,
+      "name": "Pandalus amplus",
+      "node_id": "worms:1337980",
+      "source_category_id": 51,
+      "accepted_name": "Pandalus amplus",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 51,
+      "name": "Pandalus platyceros",
+      "node_id": "worms:423632",
+      "source_category_id": 52,
+      "accepted_name": "Pandalus platyceros",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 52,
+      "name": "Pannychia moseleyi",
+      "node_id": "worms:241954",
+      "source_category_id": 53,
+      "accepted_name": "Pannychia moseleyi",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 53,
+      "name": "Paragorgia",
+      "node_id": "worms:125326",
+      "source_category_id": 54,
+      "accepted_name": "Paragorgia",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 54,
+      "name": "Paragorgia arborea",
+      "node_id": "worms:125418",
+      "source_category_id": 55,
+      "accepted_name": "Paragorgia arborea",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 55,
+      "name": "Paralomis multispina",
+      "node_id": "worms:378131",
+      "source_category_id": 56,
+      "accepted_name": "Paralomis multispina",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 56,
+      "name": "Parastenella",
+      "node_id": "worms:267700",
+      "source_category_id": 57,
+      "accepted_name": "Parastenella",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 57,
+      "name": "Peniagone",
+      "node_id": "worms:123515",
+      "source_category_id": 58,
+      "accepted_name": "Peniagone",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 58,
+      "name": "Pennatula phosphorea",
+      "node_id": "worms:128517",
+      "source_category_id": 59,
+      "accepted_name": "Pennatula phosphorea",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 59,
+      "name": "Porifera",
+      "node_id": "worms:558",
+      "source_category_id": 60,
+      "accepted_name": "Porifera",
+      "accepted_rank": "phylum"
+    },
+    {
+      "class_id": 60,
+      "name": "Psathyrometra fragilis",
+      "node_id": "worms:430552",
+      "source_category_id": 61,
+      "accepted_name": "Psathyrometra fragilis",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 61,
+      "name": "Psolus squamatus",
+      "node_id": "worms:124713",
+      "source_category_id": 62,
+      "accepted_name": "Psolus squamatus",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 62,
+      "name": "Ptychogastria polaris",
+      "node_id": "worms:117846",
+      "source_category_id": 63,
+      "accepted_name": "Ptychogastria polaris",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 63,
+      "name": "Pyrosoma atlanticum",
+      "node_id": "worms:137250",
+      "source_category_id": 64,
+      "accepted_name": "Pyrosoma atlanticum",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 64,
+      "name": "Rathbunaster californicus",
+      "node_id": "worms:254844",
+      "source_category_id": 65,
+      "accepted_name": "Rathbunaster californicus",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 65,
+      "name": "Scleractinia",
+      "node_id": "worms:1363",
+      "source_category_id": 66,
+      "accepted_name": "Scleractinia",
+      "accepted_rank": "order"
+    },
+    {
+      "class_id": 66,
+      "name": "Scotoplanes",
+      "node_id": "worms:123520",
+      "source_category_id": 67,
+      "accepted_name": "Scotoplanes",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 67,
+      "name": "Scotoplanes globosa",
+      "node_id": "worms:148773",
+      "source_category_id": 68,
+      "accepted_name": "Scotoplanes globosa",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 68,
+      "name": "Sebastes",
+      "node_id": "worms:126175",
+      "source_category_id": 69,
+      "accepted_name": "Sebastes",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 69,
+      "name": "Sebastes diploproa",
+      "node_id": "worms:274787",
+      "source_category_id": 70,
+      "accepted_name": "Sebastes diploproa",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 70,
+      "name": "Sebastolobus",
+      "node_id": "worms:270859",
+      "source_category_id": 71,
+      "accepted_name": "Sebastolobus",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 71,
+      "name": "Serpulidae",
+      "node_id": "worms:988",
+      "source_category_id": 72,
+      "accepted_name": "Serpulidae",
+      "accepted_rank": "family"
+    },
+    {
+      "class_id": 72,
+      "name": "Staurocalyptus",
+      "node_id": "worms:171991",
+      "source_category_id": 73,
+      "accepted_name": "Acanthascus (Staurocalyptus)",
+      "accepted_rank": "subgenus"
+    },
+    {
+      "class_id": 73,
+      "name": "Strongylocentrotus fragilis",
+      "node_id": "worms:569742",
+      "source_category_id": 74,
+      "accepted_name": "Strongylocentrotus fragilis",
+      "accepted_rank": "species"
+    },
+    {
+      "class_id": 74,
+      "name": "Terebellidae",
+      "node_id": "worms:982",
+      "source_category_id": 75,
+      "accepted_name": "Terebellidae",
+      "accepted_rank": "family"
+    },
+    {
+      "class_id": 75,
+      "name": "Tunicata",
+      "node_id": "worms:146420",
+      "source_category_id": 76,
+      "accepted_name": "Tunicata",
+      "accepted_rank": "subphylum"
+    },
+    {
+      "class_id": 76,
+      "name": "Umbellula",
+      "node_id": "worms:1757986",
+      "source_category_id": 77,
+      "accepted_name": "Umbellula",
+      "accepted_rank": "genus"
+    },
+    {
+      "class_id": 77,
+      "name": "Vesicomyidae",
+      "node_id": "worms:23140",
+      "source_category_id": 78,
+      "accepted_name": "Vesicomyidae",
+      "accepted_rank": "family"
+    },
+    {
+      "class_id": 78,
+      "name": "Zoantharia",
+      "node_id": "worms:607338",
+      "source_category_id": 79,
+      "accepted_name": "Zoantharia",
+      "accepted_rank": "order"
+    }
+  ],
+  "provenance": {
+    "provider": "World Register of Marine Species (WoRMS), VLIZ",
+    "api_documentation": "https://www.marinespecies.org/rest/api-docs/openapi.yaml",
+    "source": {
+      "file_name": "dataset_train.json",
+      "sha256": "cb5c6017925c0bb64dd5ae659dcc4666151e848a3e52cef75b91a0b005ebe3be"
+    },
+    "rank_policy": "seven_principal_ranks_plus_all_target_taxa_and_source_root",
+    "principal_ranks": [
+      "kingdom",
+      "phylum",
+      "class",
+      "order",
+      "family",
+      "genus",
+      "species"
+    ],
+    "extra_target_ranks": [
+      "gigaclass",
+      "infraorder",
+      "subgenus",
+      "subphylum"
+    ],
+    "distance_note": "Edge distances extend FGVC's seven-rank convention where an extra-rank target is retained",
+    "manual_overrides": {
+      "Terebellidae": {
+        "aphia_id": 982,
+        "reason": "WoRMS has an accepted annelid family and an unaccepted gastropod homonym. FathomNet's own WoRMS name service explicitly returns aphiaId=982 and acceptedAphiaId=982 for the dataset label Terebellidae.",
+        "evidence_url": "https://database.fathomnet.org/worms/taxa/info/Terebellidae",
+        "evidence_retrieved_date_utc": "2026-10-19",
+        "evidence_response": {
+          "name": "Terebellidae",
+          "rank": "",
+          "aphiaId": 982,
+          "acceptedAphiaId": 982,
+          "alternateNames": [
+            "フサゴカイ科"
+          ]
+        }
+      },
+      "Umbellula": {
+        "aphia_id": 1757986,
+        "reason": "WoRMS includes accepted animal and plant homonyms. FathomNet's own WoRMS name service explicitly returns aphiaId=1757986 and acceptedAphiaId=1757986 for Umbellula, selecting the animal genus rather than red algae AphiaID604610.",
+        "evidence_url": "https://database.fathomnet.org/worms/taxa/info/Umbellula",
+        "evidence_retrieved_date_utc": "2026-10-19",
+        "evidence_response": {
+          "name": "Umbellula",
+          "rank": "Genus",
+          "aphiaId": 1757986,
+          "acceptedAphiaId": 1757986,
+          "alternateNames": []
+        }
+      },
+      "Zoantharia": {
+        "aphia_id": 607338,
+        "reason": "WoRMS includes the accepted order Zoantharia and an unaccepted usage referring to Hexacorallia. FathomNet's own WoRMS name service explicitly returns aphiaId=607338 and acceptedAphiaId=607338, rank Order.",
+        "evidence_url": "https://database.fathomnet.org/worms/taxa/info/Zoantharia",
+        "evidence_retrieved_date_utc": "2026-10-19",
+        "evidence_response": {
+          "name": "Zoantharia",
+          "rank": "Order",
+          "aphiaId": 607338,
+          "acceptedAphiaId": 607338,
+          "alternateNames": [
+            "zoanthids",
+            "Krustenanemonen",
+            "zoanthaires",
+            "encrusting anemones",
+            "スナギンチャク目",
+            "korstanemonen",
+            "colonial anemones",
+            "zoanthids"
+          ]
+        }
+      }
+    },
+    "responses": [
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/100672",
+        "retrieved_at_utc": "2026-10-21T10:38:32.525864+00:00",
+        "sha256": "250c6ec599f2ff0889aa679728bb4d1b1d7c67c94ae0e1d2bac971ac00717fde",
+        "cache_file": "f16bfa25e4ef9df28aba736893523de1fe6fa80220e9717d67cbfa4ea5aebcc7.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/100691",
+        "retrieved_at_utc": "2026-10-21T10:38:09.420159+00:00",
+        "sha256": "cd5e848f6ecf8d2f50bd810926779c296d34f90bfbbc3c728f1a3f7f7eb19a8a",
+        "cache_file": "d0ce68046d6da4c18d9149aba9ca6eefa71126468a066a124abb64309b42ec44.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/101",
+        "retrieved_at_utc": "2026-10-21T10:38:26.852803+00:00",
+        "sha256": "7fec52ea33c5e2a18a15b7c3ed82e24061fee6c018ae6791b0c1fdcb1acf7926",
+        "cache_file": "8f4e8b4490186b9293300afae729ce44f13096af1b35ea3394e5e840ac6af8a3.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/10194",
+        "retrieved_at_utc": "2026-10-21T10:38:10.791194+00:00",
+        "sha256": "8e830ba6526464826b7b70353e8ee0653f73ecb0aba0b447354406e3238c1fda",
+        "cache_file": "42ac7b3acb61c0a6ccc6c616d2b81ecb98528b1757ad1343e23aa91fccff1ae6.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/106674",
+        "retrieved_at_utc": "2026-10-21T10:38:18.242420+00:00",
+        "sha256": "9a285310d78227a990504ac08a19e08b56e665a08f46dde172e2bfc84250fcc5",
+        "cache_file": "f4c176f007dcd031d26cf200a81b5088e5e89d9a11cf6e4d72baccc914288c39.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/106737",
+        "retrieved_at_utc": "2026-10-21T10:38:37.792908+00:00",
+        "sha256": "272c0178ae66b430c8ba385b82c3da3b4cd17f4ff21d19fa545860d5aef7bfe4",
+        "cache_file": "059d9b66fd0609867b25185be146e0c8d37451aa89993dcbe84b6f61731ea3e6.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/106836",
+        "retrieved_at_utc": "2026-10-21T10:38:41.778031+00:00",
+        "sha256": "e0c99ddc745cb78bdfabcd8582ea786fd890b3e5cf00f2d8648f75b1fa825100",
+        "cache_file": "bc6fe3e9be16b40934c0c4edf40cfbb0045949b3f50a6d0be7548b7b5a0fbcd9.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/107042",
+        "retrieved_at_utc": "2026-10-21T10:38:28.535411+00:00",
+        "sha256": "adbe9f585793af30a5c58e0e9ef0eae389e4f66739c3104619b1593bd4a7cfe6",
+        "cache_file": "190acd4d49b61d1aa0f112e6ba3ae72d099a12886d0be142e2143701a37a34f8.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/1135",
+        "retrieved_at_utc": "2026-10-21T10:38:11.579703+00:00",
+        "sha256": "7e34425648c638426a7af11df76dfc6bf04c2bac4e5565c5ac5d9e93817237bb",
+        "cache_file": "10c512053e90f746aca638df65426aebdd40093ca27e1e1ec2f94d4014b5e087.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/117846",
+        "retrieved_at_utc": "2026-10-21T10:38:56.620413+00:00",
+        "sha256": "04c75fb7fa47bb9f28a2c375ae3cff25ccb57b79d9d5339c74d815220638000b",
+        "cache_file": "9c772864186e30b3d6fc7e06d13450790d74544f5e003da9b6e54d3dd99195b7.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/118264",
+        "retrieved_at_utc": "2026-10-21T10:38:42.393150+00:00",
+        "sha256": "8afa739a7dd0741949a0134d7a75abcfe32bd28e3230d34d9bacb5a82923cda3",
+        "cache_file": "5980cb3015ac03960d7ddd45a4b2b719b88d8efa003df0e7c154a8aa72fb8812.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/123080",
+        "retrieved_at_utc": "2026-10-21T10:38:15.095334+00:00",
+        "sha256": "2304e01522c3510cd33e9d8d5fbcbb5b1ce00e283f50f17155cb82b0f05a408a",
+        "cache_file": "06d0e80bedb6d2a3e4470021d001730cadf480e4b721407a6a6ca911e4e30047.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/123081",
+        "retrieved_at_utc": "2026-10-21T10:38:22.660760+00:00",
+        "sha256": "c34cfea90c7700b7352b0a8d479e86c31dc642ef0310d81c9db534192a0742c7",
+        "cache_file": "a4a092a60ecec1280afe36bb07514e83a8b5167677bfcf582cdd56cb2532f9e1.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/123083",
+        "retrieved_at_utc": "2026-10-21T10:38:31.618681+00:00",
+        "sha256": "42ad2e61e54a8fd669ca9558bb71b974965d753e38e5bfe742665a92dcee58c3",
+        "cache_file": "7ae560ba6bfceee4e5358fcede7adbc498a077eeccd6e8e92efb40ec4255a978.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/123084",
+        "retrieved_at_utc": "2026-10-21T10:38:45.670026+00:00",
+        "sha256": "f24665fbd4b6001052590d3185dd21f3acb27e97931bdca24c1ef3334d1f008a",
+        "cache_file": "0cdf66e4b347a432a316601453208d7b5eb08578b74c021ac7fe5b091bcf24ed.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/123085",
+        "retrieved_at_utc": "2026-10-21T10:38:17.259044+00:00",
+        "sha256": "dec5b6b0c49ef8e01934edc48bcf8ad9c7d422c77c35523e44f5d2c271aebc76",
+        "cache_file": "db28cefcea05589539b549506f1e9266fdc8298f38a11f7130f86b3dd406fa2d.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/123204",
+        "retrieved_at_utc": "2026-10-21T10:38:45.089356+00:00",
+        "sha256": "0f36db82768b77cb47512269982498260edc2b39a0d7ad6e65b0557aa407bfec",
+        "cache_file": "daa895904fd0f1aba91215ca82a166c9c1c9f3d02e62cb80b5eff6826b573100.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/123297",
+        "retrieved_at_utc": "2026-10-21T10:38:30.886174+00:00",
+        "sha256": "9b3104efe8bd153d633a1f39867a9030b20dca4c2c0bac8a1b3c668d74d69be3",
+        "cache_file": "a1580e4d9bdc769bdb553e21a4dbf636dafa1e9934c0a1ce7fdb11d06af0478b.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/123512",
+        "retrieved_at_utc": "2026-10-21T10:38:23.955102+00:00",
+        "sha256": "70cb45b8f3fa9868e941c9e28d958281692d4412fc6372547a1b1db4e639343e",
+        "cache_file": "5763e9c013c10be0b7d17105ea42dedee19a50d56f756f882137c98dc2f39607.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/123515",
+        "retrieved_at_utc": "2026-10-21T10:38:52.991652+00:00",
+        "sha256": "4d745e94f1e92f15729aba8bcb2b32ef7243bf9d62e29ac56fce193ed8ac656a",
+        "cache_file": "5b919eb4af20f7ad2b3f1dc44798d23d62957599d389da991ef2ba28709a7c43.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/123520",
+        "retrieved_at_utc": "2026-10-21T10:38:59.554224+00:00",
+        "sha256": "c4d5c904983eaeab5ce509d1999957d2f48882ddc1697bca7122f94a11305838",
+        "cache_file": "5f6ae85e77b51e6d34c4e99a4b1180ba53c64e5cfdbba2f4db5ec30c07b981f7.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/124597",
+        "retrieved_at_utc": "2026-10-21T10:38:07.039932+00:00",
+        "sha256": "3022b3686340f56f7a9fd7618b9aa7a5b0aa3d0974c29eb0a7e71d55eb5eaea6",
+        "cache_file": "225723542472daee703ebec76871bc134fe915776f19f2e28a50b82b9b98c7b2.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/124713",
+        "retrieved_at_utc": "2026-10-21T10:38:55.964597+00:00",
+        "sha256": "95a64cd6d35bf26f642fdd20fb7a5d7f73d471529a99988ef0eea1ed86bd1d87",
+        "cache_file": "debef947db2f9c9c66f677b514d0c536d0dc8c40b0a49955c213fa2322156ad8.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/125276",
+        "retrieved_at_utc": "2026-10-21T10:38:33.855112+00:00",
+        "sha256": "5ca3848f0898d1d1eb79fa6406d615606c92d3c633f45ceb152249917f42c78e",
+        "cache_file": "732aee2186d669fc9450f7f6f70ba894aee6a5bfce0f642a70b19166e61b7cfa.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/125306",
+        "retrieved_at_utc": "2026-10-21T10:38:36.333432+00:00",
+        "sha256": "a1e4dc5d50b1655a68d0f294b1586df4fd259d0e479c7fe49d05407fb29d3bd7",
+        "cache_file": "4d44b249bb9173d60527246b94e930ec6617263abeb0b12c819600d06f566d1e.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/125326",
+        "retrieved_at_utc": "2026-10-21T10:38:49.640004+00:00",
+        "sha256": "6414d024fc73e82b768b7d9755d47b943275689a4295d6d55520ebc04a2c1756",
+        "cache_file": "faebe8b5242e982bce13bfdf22594862ab88bb35c4072506548dcf404d590955.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/125418",
+        "retrieved_at_utc": "2026-10-21T10:38:50.399494+00:00",
+        "sha256": "5071eb19510bc9f1c2286e168df6f346e7a7c326d48005431f38b110d7fb9913",
+        "cache_file": "fecc63e843c7cf65ef099d14dc1a1b139cca391d6c8be0c35874a7360288100e.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/126175",
+        "retrieved_at_utc": "2026-10-21T10:39:00.862010+00:00",
+        "sha256": "3c483689e1c3caeb23bba1d99b2f533fdfd9480f5992d37931506a609185bd4d",
+        "cache_file": "35cc9cf3c6d5e38e9247b4d5e81d9724079c76b93df081b5c679df1bf67a4e1e.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/128490",
+        "retrieved_at_utc": "2026-10-21T10:38:26.000633+00:00",
+        "sha256": "208bab772c5dffdc3876b4618e02eb1333779c216a1e7686f283bf11bca85451",
+        "cache_file": "49ed2192b32c6b4c9aef526158bdce16768f3dab9069a05929ed2382dcaca530.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/128517",
+        "retrieved_at_utc": "2026-10-21T10:38:53.733051+00:00",
+        "sha256": "72ff2f1fb5d39534545898d9c7b9f5456b85e36f3a80e427abb1e4e61df914b5",
+        "cache_file": "53409cdd8c6214e91a7062f3e25fd80357dd90679806f9f33303824aacbbc188.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/131694",
+        "retrieved_at_utc": "2026-10-21T10:38:07.993094+00:00",
+        "sha256": "e3aa282c54c9ca0fb08a4be584ff48b63003ecc26e5a34109c977cff6f363fa6",
+        "cache_file": "5ac8656d064b9fb37a036d9268995c9796c454327d793336b3042ab3458d29ff.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/131893",
+        "retrieved_at_utc": "2026-10-21T10:38:13.196055+00:00",
+        "sha256": "047155faee6b61d213c6f2d891f98d84840df125598e53d6be4366851818622f",
+        "cache_file": "e4cd06efd0e5213928dfdd3a846ef8c9da8998d3ebb70a359357e86b78cff818.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/131907",
+        "retrieved_at_utc": "2026-10-21T10:38:43.322864+00:00",
+        "sha256": "3ac7f18d5f0361a056e32121a9d76c9bbb25fb1f1c64fbe65cec296d40ff4151",
+        "cache_file": "1d573ce90a376d6f137ceac730451a6b4f96fd29a9c52b9ec6f7d88b47674575.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/132107",
+        "retrieved_at_utc": "2026-10-21T10:38:24.652038+00:00",
+        "sha256": "533300cec998a4e161f75e4495b638cba0ef29a6f29423fcb460edba0dbc8263",
+        "cache_file": "598dd34644de656cbf8614ad57ebf19962ddf68e722c4e627e091250e153d866.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/1337980",
+        "retrieved_at_utc": "2026-10-21T10:38:47.316647+00:00",
+        "sha256": "c4606d23a6be39fe0662be91c75126822a4b649083ca0a10f69f216c6a0db087",
+        "cache_file": "0305428753f3050845ff46b43999b94819e6ffbb23004a344d2f615ed2892064.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/1360",
+        "retrieved_at_utc": "2026-10-21T10:38:10.203651+00:00",
+        "sha256": "165f2d3d42df5018cf8699cba9aa60619e1ec1ebedbc59acf6b191c6eacccfe3",
+        "cache_file": "f8f2c4f360c30752f9fa76ef177666791668119c9a717a5dcc72ad469f53375b.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/1361",
+        "retrieved_at_utc": "2026-10-21T10:38:19.808911+00:00",
+        "sha256": "f830b314736f65a0554d5c0dc34f379e33cf49583eae65d6a94d5ff4f67a1d5a",
+        "cache_file": "23a0d5fe8cbf098efde136d24f2b17700b174b65dfd33a1c38c02f164d8cb0b2.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/1363",
+        "retrieved_at_utc": "2026-10-21T10:38:58.987430+00:00",
+        "sha256": "862e296a971477d8755b0f36b7e9738ff3443d8d34dbc082e7d9a704f43d6b63",
+        "cache_file": "e5d0f0ae87aa2395f53617bea770774021fc7283bf82eb414cb94a1f6b1b7c12.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/137250",
+        "retrieved_at_utc": "2026-10-21T10:38:57.681826+00:00",
+        "sha256": "63080fec1765b3cfbdc171089d25aad0569a9cc6f86b746a5041cad2fab8ee90",
+        "cache_file": "86e04d3420d8cd769330b4e68e30938728aa93850b4493027086e5bd702b86e0.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/138318",
+        "retrieved_at_utc": "2026-10-21T10:38:23.278986+00:00",
+        "sha256": "60ed1b5a7eaafefad26aa664cf7a72373e6f05fafacf457797cd1fb6500fe518",
+        "cache_file": "e8051552b82426f527bb9fe0b17d7f26fa357cfcd65c7462e81a3b4bfcc19704.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/1417788",
+        "retrieved_at_utc": "2026-10-21T10:38:16.050307+00:00",
+        "sha256": "614908e1e2775335b0fdc550e15a374a1e86fc788a984e746a8c0260b6f18967",
+        "cache_file": "b5a99d904871138b70facd3c5fbf70ee09291556379c6b3ce92213e7da2fd018.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/146420",
+        "retrieved_at_utc": "2026-10-21T10:39:06.087219+00:00",
+        "sha256": "72b4f169106f8a6112896daaefd2d4f8e20304f721f4b9e743af733b36903afa",
+        "cache_file": "5d3e777da2c672b73eb12050a55f6966fc2b303b261af8de07201e510bb0cc42.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/148759",
+        "retrieved_at_utc": "2026-10-21T10:38:46.556447+00:00",
+        "sha256": "ac0e90a6c3a213dfadb5f762b626f71038f5d84feeafa69dedf392aecbed7352",
+        "cache_file": "9a3cc9ee021299326e293b71601f8eeccc809b783b6f8bff82faed9487bd1447.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/148773",
+        "retrieved_at_utc": "2026-10-21T10:39:00.181282+00:00",
+        "sha256": "f6089cdf37690239205319d9d1cb41e419465f60e5f8218198e9ecedf0b37d34",
+        "cache_file": "2f26f80b3bd54aed17ff6978b390b86e1369299a97debedd5557faef449f6951.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/171636",
+        "retrieved_at_utc": "2026-10-21T10:38:29.099632+00:00",
+        "sha256": "dde1652ecb2e03f1aa07cf9bbf6856c1ce814fec212e209edf888b25cdc3e727",
+        "cache_file": "c7dd9c31e7a6bcb4faeff3ae2edf4657e11265a81b0750d6bbbf644291756e75.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/171991",
+        "retrieved_at_utc": "2026-10-21T10:39:04.005320+00:00",
+        "sha256": "22a9049e20c61d959f9ca72111cb87eae7d5fdc0eb6f49d2e850c32084c4962d",
+        "cache_file": "eafb98d197607aceff60106cc28bc2d338760f98512c692d31e7823c92d09536.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/173124",
+        "retrieved_at_utc": "2026-10-21T10:38:34.537261+00:00",
+        "sha256": "a9e12d97cbbfbd6840fcf7b7de40a254497a891d9298bc92a29daa34680eccc2",
+        "cache_file": "5c62430bc0ad13d96ce01790ce3d2798f749f1b68af1e0abf7258e9463600fc0.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/1757986",
+        "retrieved_at_utc": "2026-10-21T10:39:07.062324+00:00",
+        "sha256": "b51d75c3079aa288053d9798242f0794dbdd099df90aae17a2d4015e8a7e81ae",
+        "cache_file": "5776cd36a7971cc374a27b2c50e136dc04c05bab5a31346459a046a627396d30.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/22612",
+        "retrieved_at_utc": "2026-10-21T10:38:30.338061+00:00",
+        "sha256": "117b9647cf98d1f067b8c98e8c02c274e3e4fa7c2a814d7f0f508159de06205b",
+        "cache_file": "c49dae587568fe81d102341841a71a83791b2cb2764fb33aee8c9d236226bb81.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/23140",
+        "retrieved_at_utc": "2026-10-21T10:39:07.785239+00:00",
+        "sha256": "04dc36f0466fa4fe5fb83146b25b059b9a42b6f7b05440c39c9b864e3bdd570c",
+        "cache_file": "36df7616c5b9a1192f17a2065c179d6a96cf0b3efcce36c1459328fff8e2c9cc.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/241954",
+        "retrieved_at_utc": "2026-10-21T10:38:48.822045+00:00",
+        "sha256": "82f8fade9eeddd175bcf02066279c026c8aaa348ca01f56d2cdbc97558efc2d9",
+        "cache_file": "d16bf016028c611a60c9a135525a339e35da24d017df4c082558e4cca69ce870.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/242160",
+        "retrieved_at_utc": "2026-10-21T10:38:38.514154+00:00",
+        "sha256": "41406e181d307b6ecf33b4374a84e85e183d01c5cb3e259b3845339ed06654ad",
+        "cache_file": "83167e958f916024c81a1e609c63d7ac9e785dc6088ae2cafbde02f6831509a5.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/254844",
+        "retrieved_at_utc": "2026-10-21T10:38:58.333482+00:00",
+        "sha256": "6776bf27695b5d0c7bddce5e612c7b2440eccf18523d0e16a4abe069c2ef1cef",
+        "cache_file": "8b86bd5b10006a9093e38e84930457d64d79aacb796744dfd4e76c9884c97f9f.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/267189",
+        "retrieved_at_utc": "2026-10-21T10:38:08.565806+00:00",
+        "sha256": "3846f5bc8e933ac49064bf7da26d0122dec595bee83fa0520b2c4ed13083786e",
+        "cache_file": "8b43f16d3d04d15d82da9fcc72f83679c3a8766dc595cc30e640577df5eec6fd.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/267700",
+        "retrieved_at_utc": "2026-10-21T10:38:51.985858+00:00",
+        "sha256": "7966982a3ff4c5e75659da03b0cfd73f95fe8a0211e57719ee426c82d454925f",
+        "cache_file": "18c04e4081914c754d2790ce1933eed64d92746123dff3c39b40873ac210a52c.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/270859",
+        "retrieved_at_utc": "2026-10-21T10:39:02.352363+00:00",
+        "sha256": "aea30047f178115db5f90baecfd7516c721ebc7290c447204ba466286502cf6e",
+        "cache_file": "28b39f92e0951ee0acf9cea3e260e9a472f0f31d3751bf8e11f149947e003d72.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/272458",
+        "retrieved_at_utc": "2026-10-21T10:38:39.184311+00:00",
+        "sha256": "fff50e9e44c07c1bfd0096afad1705eeb5c2c636213c21508d583ccd6fe84a8e",
+        "cache_file": "5d6bdb0018513c29eaaf39bb9c0a1dfcd4c64336356944e5bc719ae1009d28ee.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/274294",
+        "retrieved_at_utc": "2026-10-21T10:38:40.686229+00:00",
+        "sha256": "7b1314a6c15a617bd3c0f61487769dce25593d8676f8b2f83cdf1b852bbbbcbe",
+        "cache_file": "870494c41f19cfafa2e6b891119cd2f18bb7397f3177c5ef7b416bf06a0732b0.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/274787",
+        "retrieved_at_utc": "2026-10-21T10:39:01.592673+00:00",
+        "sha256": "7098765a396e76182a597be0ebb4c9ee10cc6ef6a90070fdd31d9e93344f85c3",
+        "cache_file": "d6c1717b0611f7587a29c7a091306c8d522f2e9217b7d07e310a8c4328aa38dc.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/283704",
+        "retrieved_at_utc": "2026-10-21T10:38:39.839364+00:00",
+        "sha256": "49c2601968d275cce2559792440cccf0a91c9eb7ea813ad5be17dd6b192c1b8e",
+        "cache_file": "b4fd6e1819ae87a0f6c539c4ed16ea8d484abc7f30511ec33dcff5af293062c0.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/283830",
+        "retrieved_at_utc": "2026-10-21T10:38:22.087106+00:00",
+        "sha256": "55b56c904ff2a723251420e8c663f051207664ae1b1b69386929c75087e18a4f",
+        "cache_file": "6b75e4f9e06648d9a1f2a2214d5fa53eac911c4d92c3fdaddda536207d9d3bb0.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/342023",
+        "retrieved_at_utc": "2026-10-21T10:38:44.225315+00:00",
+        "sha256": "f6643d769a43895b56ef23569226c6b506adc672295727da8820b6e2ed37f555",
+        "cache_file": "6ee3204551517997485d5af0255180baa7d5891030ab3e8213edd525ef2ee307.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/378131",
+        "retrieved_at_utc": "2026-10-21T10:38:51.312956+00:00",
+        "sha256": "5f498d3549424e07e1ca592fe61541e5f15a2e6b31f444b295b91e26cc5ea88c",
+        "cache_file": "7c3f037feca7e1a662cc769c83b0339f080c87f258579109502cd390f8fb3d57.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/423632",
+        "retrieved_at_utc": "2026-10-21T10:38:48.016322+00:00",
+        "sha256": "a8b672f07b90f7294b47a44ca381c1117815c8bb15083d43c95c350bb7fc7500",
+        "cache_file": "a36886565361d703edf5bd40590e56438ab84fc670b70de0b4e3f0348ee61920.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/430552",
+        "retrieved_at_utc": "2026-10-21T10:38:55.162473+00:00",
+        "sha256": "9e9f562cf6abd55f3f587fdd95de5ec7f597575a0127239eafd60a62577b4de2",
+        "cache_file": "bc06cbcb51e4ed2cca8e0f26d5f7a14bcf373f26e75a5524a8f44d8ffe71b409.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/441520",
+        "retrieved_at_utc": "2026-10-21T10:38:21.259988+00:00",
+        "sha256": "85c09751e79a22e7594d2ecea484822c343c132b264279d077e854c639273289",
+        "cache_file": "5f0cb588eddb4949de9bee998edf924fccd2ce49c5a86d9392611cae80cfab4c.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/442165",
+        "retrieved_at_utc": "2026-10-21T10:38:20.613150+00:00",
+        "sha256": "2ea60c2c29e75b253e66308a8d9c346366d780b27ad21a0748e6c10107f34c81",
+        "cache_file": "c23222d180a14dfcd529ae9936a5d9d9f226db5ae7f56454137d8df7e3af154d.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/529431",
+        "retrieved_at_utc": "2026-10-21T10:38:12.229618+00:00",
+        "sha256": "c1a00d09cc797ba54119604348496448cf58344c83c5f1a3aaea15fa058542c2",
+        "cache_file": "c912a125e9075a0fef6cbc50cbba8042ada280b6febe1166bd0e6f14ef4a21a9.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/558",
+        "retrieved_at_utc": "2026-10-21T10:38:54.367972+00:00",
+        "sha256": "8aa0571dfecdb56521b839821afe08a094e3eb181a65056ce009c4ac123e6313",
+        "cache_file": "45280064d2ceff82bef6c70156ebea537be567a99a93c1ed1486e97e673b6b1e.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/569742",
+        "retrieved_at_utc": "2026-10-21T10:39:04.731203+00:00",
+        "sha256": "bc6f04c74668d96f2c0aa2907a799660c8281c9d6fba8078fa5329e8b7878e12",
+        "cache_file": "65d8aac1770093659b5e636e28c9cc05cecb805f8d82f2d3dee626b3ca044e97.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/582522",
+        "retrieved_at_utc": "2026-10-21T10:38:33.295050+00:00",
+        "sha256": "1ff5803ae3438cac26d61ac99d51e14634f055ca81e36117ee945ac9a5c90d2e",
+        "cache_file": "6d15af19ee91a8e3c9816d9ff6529387e2390d3cba525637900f0ee69ec30765.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/593074",
+        "retrieved_at_utc": "2026-10-21T10:38:37.220906+00:00",
+        "sha256": "03c6bdff2e20c780a82df2da8abe2775404dd99653050caee31e459ae9745a8a",
+        "cache_file": "7f7fdee4e824e4c02466732027619a1e09ef8eb8e28bfa117a799aa5f58c21a3.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/607338",
+        "retrieved_at_utc": "2026-10-21T10:39:08.429548+00:00",
+        "sha256": "26c033aafdba644683ce0bbb213111076b3cfb53ddcb431817678b1fb68a92ed",
+        "cache_file": "049498829f51d9c1c2976d096be37d1fc9fc071dec359eff0a5ec7239b5d0d52.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/714272",
+        "retrieved_at_utc": "2026-10-21T10:38:25.423529+00:00",
+        "sha256": "f1293cec14862f66cc8224b6cdcd6817f3f6caa2639a6b1960fea055b7b2a222",
+        "cache_file": "f91b77049841c83ac170447ee9f0b1ad49628f982d22c54a1d8d65e63b9a0fe0.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/724715",
+        "retrieved_at_utc": "2026-10-21T10:38:29.717185+00:00",
+        "sha256": "0dd0f194ebb2187d58322affec34c4110b1d7a8b3c8b68918b652a95c724faac",
+        "cache_file": "bc36215777ec453d24e92c323a3808e05c21aae23db5893459f11517d33c4c45.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/759744",
+        "retrieved_at_utc": "2026-10-21T10:38:14.363498+00:00",
+        "sha256": "1bb8f4214341df83ce440d7753bd0748febcfb14baa79bdea043abe9dcb8685c",
+        "cache_file": "780fce83d8699619b96ad050b1066a93d1090740fcaedf75f59af2d1057cd67f.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/944595",
+        "retrieved_at_utc": "2026-10-21T10:38:27.594673+00:00",
+        "sha256": "58cebdc3e27c7ef2ccf61598e84fc7ce0f5bee4a8aa97b1a3732050b48b741cc",
+        "cache_file": "15e3bd3a206426940a5be0e0cb05bff33e19acf10adf427e002166ca47d24bf6.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/982",
+        "retrieved_at_utc": "2026-10-21T10:39:05.496358+00:00",
+        "sha256": "1511a89cb391a8522ed1f34f58d3aa2fd5085ebe46aa52849588bef432af7ae3",
+        "cache_file": "1e8257cf662cf319bc4381ef506d76679bd28040078c4e04d62610da9a3329a7.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/988",
+        "retrieved_at_utc": "2026-10-21T10:39:03.056009+00:00",
+        "sha256": "4df5505902c44ccb5c575519adeaf2331c8b76bad2f50f04c0b24ef0cd35fb11",
+        "cache_file": "9ce7094632c9c20b446443c93f225d966a096688e380e2b0fb8d610b00eab4fe.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/131694",
+        "retrieved_at_utc": "2026-10-21T10:38:07.730769+00:00",
+        "sha256": "d1d4b60d1796a6d98e1572d4bf3a70cfc61784d68f06188408fe5d4e6e52d079",
+        "cache_file": "05fbf54e83bb0eb412683f1546f22fda5e3f1ffc916fe810e2799634ad4ea491.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/1417788",
+        "retrieved_at_utc": "2026-10-21T10:38:15.775771+00:00",
+        "sha256": "e176a3a16b140e9dfef03b68585d459da6f9ee1a08fc41ec2f8a689155bf6d7f",
+        "cache_file": "395243fca8597d8bed5b0dc0e056500aee954fa4a98a9a3eb483bf25aebb0802.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/171991",
+        "retrieved_at_utc": "2026-10-21T10:39:03.758364+00:00",
+        "sha256": "fa2d389094d78a85b67ea38d7ea45c002a4e20b3159da3342c245be5fb72c708",
+        "cache_file": "ebec4d8991b75d1486a4cb70d92e3b8beb793f9d4c2c1764af46755b987c1553.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/1757986",
+        "retrieved_at_utc": "2026-10-21T10:39:06.446184+00:00",
+        "sha256": "68b07e6ed617e7890b8d891a4c766b51d0c4e26c961dd1a7c3db4f75745f9acd",
+        "cache_file": "281b4fc2ef5e199171bd8fdc779a1fb6a1ad05b3cecc0c580e334fb0ae72b347.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/607338",
+        "retrieved_at_utc": "2026-10-21T10:39:08.161797+00:00",
+        "sha256": "fd50ba1ca935f29ea2cddced63172be4e6a0db7ac309efc75b4e4acb66125639",
+        "cache_file": "4d7e0ddae84b272e7212486fb17941c573c4f9909950dc37f3f7d1e7faf2ff09.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/759744",
+        "retrieved_at_utc": "2026-10-21T10:38:13.943894+00:00",
+        "sha256": "5787c638c36bb58d59cd4df74cebd132727dbb3cae94b64ebc0865cededaee59",
+        "cache_file": "6b73f28696054812fe63fad81e58404257732f783e29f47070870b0258f2e6cb.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordByAphiaID/982",
+        "retrieved_at_utc": "2026-10-21T10:39:05.158797+00:00",
+        "sha256": "1e52a96e9a87e86563a1826bb9d913df2b2e9496aa133cb95a7dd7fd8d877beb",
+        "cache_file": "2b7d89591521a863503630944ccbe42f7724abab0e5f582ed1fd0aa0ceeaa52b.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Abyssocucumis%20abyssorum?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:06.768795+00:00",
+        "sha256": "1dc57a42676a1c4f7f7ad00ca6bb5432059c0e9c4b8326e1379ddb861151b899",
+        "cache_file": "f34dc836f0013547940cdbabfb6504cebd77fbe38f3eedbc564cb1cd8cc038ed.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Acanthascinae?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:07.398093+00:00",
+        "sha256": "0e49dd7b677b2bb02aab0516b7205d7d336b98ab4d40e0bda50bf3b51c9482f6",
+        "cache_file": "90e170d26806c60a79b2674143ce4194ad46446856d4f8317b7446ab0ee0b950.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Acanthoptilum?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:08.284249+00:00",
+        "sha256": "d17b735857288d3cbcfa49f74b866988ad64632fae78da176cc0c5dafa87cbc1",
+        "cache_file": "8c0a8914799f33f6f3b9cf312bafbff15c7de3c9a18179e37d0961181c23c7d1.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Actinernus?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:08.834552+00:00",
+        "sha256": "1538bb8573e654364850ece22ce88632b5b4dc4d1800eb12a8102bee6ef1b04c",
+        "cache_file": "2e52fa06bf5f5ab760b0c871fd43244be96de45ecf483cceb09345378a0889f8.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Actiniaria?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:09.861094+00:00",
+        "sha256": "14be38f18c5ab202a6ba18b5a6cb641710b2ba3c181478b3026baaf57a1948ab",
+        "cache_file": "34553eff5607f22aade1db8ec2afaf3041ee352cecafd5ed377b4b283b417ada.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Actinopterygii?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:10.496767+00:00",
+        "sha256": "992c2b07dcfad9e0b24fe9c927c5e103fb3f70be36d1ca2668e1107a1f10f1e2",
+        "cache_file": "79ff91fa3d9ee8a9495ebf900a6f3e019ca9979c73ad6c5dba00f52b3787ecc8.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Amphipoda?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:11.149206+00:00",
+        "sha256": "757127a494b0af2f13145a1a0161e3255efe77fc5961d8d70fee54352a81912b",
+        "cache_file": "3f37dbf3cf3bc56bf1d1ab4a079575c4d9ab2f38381351303efc57e326324523.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Apostichopus%20leukothele?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:11.923816+00:00",
+        "sha256": "ae452faa925c7fb66feaabfe21776fba8b9129baa8d0532dba1c2ac53357d48d",
+        "cache_file": "c6427cb121114d92fcb6eaf0438aa4811129eeede48b34e0376717c33ed8fc0d.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Asbestopluma%20monticola?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:13.496620+00:00",
+        "sha256": "d57d832798f00f12dffabae345c749d6b88b54ba0202a0f0275dbf406e744b61",
+        "cache_file": "64f81f46e98964fae8725c6238fd228218720b4a2b8c5a4d6e66b0179d7b608d.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Asbestopluma?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:12.777591+00:00",
+        "sha256": "481a5e87d21deb71d79ac914e3e597252c0bbc0d2c87364db995a0ba66fd7f62",
+        "cache_file": "27960b5bdd14c64fd934c3378a39e973f9f8a511f1ada1b51429e191c58f5f89.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Asteroidea?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:14.833956+00:00",
+        "sha256": "1208dea6a96357119dbb32d2555ca58e4afd28bc7cdd91ae4fc72523d1ff9ea4",
+        "cache_file": "e556e3415887cf1f2d0d23b19074351ec969c09e2bcb030f4220d5335c51a4f9.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Benthocodon%20pedunculata?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:15.489297+00:00",
+        "sha256": "1d12b785bfee59cb816d16a3a848e1156237e2e28a74bbf3dc5f4bc1cb6a3b98",
+        "cache_file": "707680b1a1955e24ee3f1800c3e5d53f38940901847bafa4cb851457ab05d8ca.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Brisingida?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:16.861429+00:00",
+        "sha256": "eee2dbbfe60bd35867f44c44a9c85ec24063dcc4948ab7fb11836417b79bf2ca",
+        "cache_file": "bd75c2726a119b5e64653d3d5766884c5369925619e1a54cbb0d8eb477bdcc3a.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Caridea?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:17.764313+00:00",
+        "sha256": "75a6c830313ba8ab9070a6119feacef9d2cdcce90125f34898f6ec8ae7578a6c",
+        "cache_file": "75b134d91464d16da98444d78c86bb94fbf75e1fe64986685da13861b5237f65.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Ceriantharia?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:19.070062+00:00",
+        "sha256": "2933a7c89752d9f2af4b5f8cb5e5d13dd88ba0f97a8325eb6aff4c1db29398b5",
+        "cache_file": "161f2ebef82a4f7bc0c7c381731d2ee53c7b8016325e1955b093ac5bff01c32d.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Chionoecetes%20tanneri?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:20.205017+00:00",
+        "sha256": "3917ea07f3b2a509627750ba9f9d36a6da43f5ee59b017809e0b9a594e117b49",
+        "cache_file": "6219e09aaff4eb2e0677d900e720fd69760d09340fb9fc5cea13f3f5ad875e4a.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Chorilia%20longipes?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:20.979965+00:00",
+        "sha256": "eb9724a40559647caab090f55d6cac1d2561635cfe083721e680990b5ef78aa5",
+        "cache_file": "b6945e53609a2ab2e42d442d4735af94791e9dad3a6c56407c53676cd252228d.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Corallimorphus%20pilatus?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:21.631349+00:00",
+        "sha256": "43759f73d4e18d263f6f12b68849172f3b4a5a2d16c52212bc38701edbf61778",
+        "cache_file": "e98e77d1ae35b28f7275bd5dfb02edd6752e2832ba3efa5adedd262418f56205.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Crinoidea?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:22.385639+00:00",
+        "sha256": "c39714d8e3143a6dd4e74d65b2e30a1ac757d866a5a4e5a5195a7bec162b1114",
+        "cache_file": "01edafe6b989b6a8d4c600cf14ac339fbd335041e9728fe9c120ffd5c3408bd9.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Delectopecten?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:23.007373+00:00",
+        "sha256": "79a64803c71d1aa86d84e7089bf4de9639b06f26059cd3f6222051e5fccaaea3",
+        "cache_file": "11235c7000c73c3befadac037c6949ff28e35f17887519ad2f04ab31e73f3bd6.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Elpidia?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:23.578614+00:00",
+        "sha256": "06d0eed463e747f26ab06094be282b77fff7cbfdff4dcce473155b348c0003d5",
+        "cache_file": "0b56ad841f460cd5478fadeaa5619985711b003e2f34b6211f6d8f68af8e53d6.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Farrea?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:24.274839+00:00",
+        "sha256": "73fc688406c64a3072a72c461bf675e9cc94cf005777a4edffee26de8310260b",
+        "cache_file": "4d189935d22e35016ba27f865c30cacde64a3cd316870551f53b7f27048259c4.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Florometra%20serratissima?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:24.939206+00:00",
+        "sha256": "192f53369050390ab0438c98bdab47fa897c7eefec50f4fd0db7d3a6635fe509",
+        "cache_file": "2f10ca85b7d65cdf9bc0c65ccfc7b0ed5b488d6dd672a3746f38fa755a6cdd6a.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Funiculina?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:25.736767+00:00",
+        "sha256": "df7af7a521c2425f2a2272093157d9a98f27dac25b7d6c9f3c6dbeb2839c528e",
+        "cache_file": "57710e94c38ddef53244ffa10331069c93ac387d1e02df34bf8bae57148d40fe.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Gastropoda?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:26.589527+00:00",
+        "sha256": "3b0776ffc8fc0ffa0eaf1cceb073dae0b9853569c6610c522aafd9429adf9e7c",
+        "cache_file": "d8947a278f37470e8db0a82e80df4fb572652c0dd6b97c28147cf1f7da133a8c.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Gersemia%20juliepackardae?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:27.221071+00:00",
+        "sha256": "77a6c58707f4237f54a4c94a810c76573e2ab4de39dfcd384a781442dbfe6b74",
+        "cache_file": "a47db19621522d8102938c1fecbd362f4b8c835d40231cc51ae8a430a0879530.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Heterocarpus?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:28.219707+00:00",
+        "sha256": "1efa5f41b2601acf6ccc7d8fa44746e400fa1ad3f245f52904080efe4e6fa9bc",
+        "cache_file": "637654a73fb733e09e389d28c2c41bde93d50cefea27a1aae0f77d03e5e714a6.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Heterochone%20calyx?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:28.830272+00:00",
+        "sha256": "103d6ef638c78200d739d6ea0488634a71330227e4f0967a71c7002c57ede672",
+        "cache_file": "49779e6c50c5ef8a08839926f3df48dcfbd5ef7a700e95011803fbdf8827e8b1.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Heteropolypus%20ritteri?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:29.418683+00:00",
+        "sha256": "0c40bf3d7a5243e22f1729c3fba60ef396fb7f056b9b86645e76d32a50ba546a",
+        "cache_file": "053bd5b953c90602a6ab3f1d6fd20ba74043a619202a1973498034024a83ebf1.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Hexactinellida?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:30.061425+00:00",
+        "sha256": "b18684674651f7f19419e81133572160b513d57fb23b523d728c77dc0a9d57ba",
+        "cache_file": "520d4750b821c34240a8fe5e0686cc403c79eaeed2148ad85dd6b36d31f6ef98.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Hippasteria?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:30.618738+00:00",
+        "sha256": "7bd842aff50ac3de30d498f9c5fd8994bd884a650d480561b258bba6283b98f3",
+        "cache_file": "7dbcefd1e38faca4092d92d0dc80e9c341bb2142ebf4e23432e0518fcdef2e25.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Holothuroidea?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:31.279246+00:00",
+        "sha256": "072495c0ef33c600dfda1b605e2a17457d6cb0a7d132cea2077550f402d6591a",
+        "cache_file": "a7259067c36cc2fb0288eece8cb1a7f6bcd81771a062a1601f826abf0f144ada.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Hormathiidae?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:32.028977+00:00",
+        "sha256": "7f3ce1d54bc420df08369505aef730d518d7ba3967ca9966e62d084cbbd49f7b",
+        "cache_file": "9a9eccc51188d66329f0c740d0fae37fa06a4cb21ce3a3c608f6089e69a93946.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Isidella%20tentaculum?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:32.900772+00:00",
+        "sha256": "fdf3707c41d3358500c02b7aa891f9cde9aeca828a0d479573e86514920308c3",
+        "cache_file": "714638f23ca3c48b0851e0662189abbc4aa4eb1dd24324c3dd0885ce336e4315.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Isididae?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:33.601268+00:00",
+        "sha256": "1651be3f6464fe637a4ce14686ffda8a4dc265328db1991036ab8f41b1173204",
+        "cache_file": "b7af521e8193d6c1c6fe6ebb79b8de704f0583827c6d0cc049d9f163b3fd4ae4.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Isosicyonis?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:34.244544+00:00",
+        "sha256": "882bc2a5dc41b139dad526adcd62351cb37122216ddaa601b02e70424bd42c36",
+        "cache_file": "e7df7ad29a39913b362477e121145309c7116fb896ed869bdcfc77ca5deb0b28.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Keratoisis?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:35.926858+00:00",
+        "sha256": "8f7768cde53341ba42811b3d4fd495033664a95b95e7aa74b31916651fb96ed5",
+        "cache_file": "371c5b316841fb1c02bd1fbead3faa5c60ea7360210544b6713ca58124c4f543.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Liponema%20brevicorne?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:36.744896+00:00",
+        "sha256": "c810004e85c019ea6156a55aa5bbcb8bb3e74a292cd9d99e1e894ec74b1f8366",
+        "cache_file": "1c4a32d13880b3bf5744ac4a7b87aa2cf8390058bbfad64fa262c005f80f30b3.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Lithodidae?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:37.482388+00:00",
+        "sha256": "50ab0d7d4de11fb5a4d26b1beb8abe7228e3525132582c72b945c0ec47544997",
+        "cache_file": "25714809aa857b76d250293705eeb9b5b04158a0230a1506b2ba058433568ec7.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mediaster%20aequalis?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:38.075741+00:00",
+        "sha256": "6879e51ccd5394c82b2d7aef55a317c796881c6dd156c248cf8758877b79678d",
+        "cache_file": "853c8428a9cf0eb3b15b65f600a2dbf97da91ac5e13e7be01e16dfa89a475f40.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Merluccius%20productus?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:38.913091+00:00",
+        "sha256": "af5670d129237104c5834fd6d8ee2ba91eb8f55404668934b67ca13660698b0f",
+        "cache_file": "b4e2afb9b1166c02482f32f8c41d03e40120baa75cffb2ee67c17daf4f113cda.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Metridium%20farcimen?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:39.568251+00:00",
+        "sha256": "1f9cbf91cd2791b2c6c02812ea60e1d7f168acf338a190562aba1ccc09256eb8",
+        "cache_file": "4127e19fa174a7f933a587135f26bf030d62c63553bfa4e14a99b127c31dda82.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Microstomus%20pacificus?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:40.143970+00:00",
+        "sha256": "594d588c1c547dc2f90e274b8889d8d90b41e8d2db9811847aad0327bd3e2806",
+        "cache_file": "f001c0581117d38777839cb653a297a62963303ec3708920c803339bbebbdfff.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Munidopsis?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:41.491518+00:00",
+        "sha256": "671c4439efbc1f688df258bf992ef7313e6b795f9254641c57005ff947dfa947",
+        "cache_file": "61ef78ca259cec2619b5344c404bef18c95c3f859a100a22a17cdc5d0877ff87.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Munnopsidae?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:42.111645+00:00",
+        "sha256": "0fe187675e7dbe0afaf52012c57b4d2cd7331282cbb2cda74332a646c8780774",
+        "cache_file": "8f29ed8f8bc852b1905cdec16f902e8e121ab6ce62e6de02d8da87897132a703.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Mycale?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:42.814474+00:00",
+        "sha256": "9bf40a338ea7dabd9e7165e1434da7421eeead4384795976871937ac0b707ac1",
+        "cache_file": "cd2ec7a12061d0184b58c61574e60b539f05c978f08c5c10cc7fb7c23255ab01.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Octopus%20rubescens?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:43.683700+00:00",
+        "sha256": "534e7dfaaba9a165383321dcce66a37cf04b78eddfef7aa8030f18d88c250bf8",
+        "cache_file": "7961bd9a6f1259ce9fd6d30cd036e01374adce0b3f5e692def7af582a4f87d5e.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Ophiacanthidae?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:44.602120+00:00",
+        "sha256": "571504f48150cfe4ddfdcd61c68f03dd2189933b867e35ce92ac6d411b674550",
+        "cache_file": "791ff5a74b0048df0f825377a5ed9dea208ef0282208cc7a10a5f06f4a0f4a59.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Ophiuroidea?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:45.416513+00:00",
+        "sha256": "ce8a791315e65dc603cd4381ccaa5e6b26a7498d48334c90cea64e3988e32214",
+        "cache_file": "4682b701821a2ed96aa1387cd954985c3eeca0562d3523dc92d58d56f77fe0cc.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Paelopatides%20confundens?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:46.142634+00:00",
+        "sha256": "6085f5d159bba2ddec9ed4c7b0c87a0e97fb974f68b323953a2544066087f362",
+        "cache_file": "9ecc98b91a11b9c2fde93020cd76115e4e2bde06c5467c71d4731afd5445ad71.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pandalus%20amplus?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:47.007335+00:00",
+        "sha256": "225ca53153fff80022d44311e17c81c3cbb29f695fb546e2531291923d76f518",
+        "cache_file": "7ab1aabb1c4de237ae238d2b726fbcaf1ca7c50797ac1e2b618e89b316c510ee.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pandalus%20platyceros?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:47.628996+00:00",
+        "sha256": "de23bac3876773da6105d3f34c03f9ff26b1def291964f6ab5c41f1fd7f5a829",
+        "cache_file": "8d5c2dd7754f85a75b7baf4cc09d10d4e49fb919ce5e6adbdeed61afb9b68f93.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pannychia%20moseleyi?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:48.453878+00:00",
+        "sha256": "14b4ec9203b5ba44016e67c2c4ab5ab6a1ccbaccbb35ccf66a6662cb6f7151d7",
+        "cache_file": "79406b2603f93281f921c00a736ae63c92b940bb53402b1faaafb8fb3509effe.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Paragorgia%20arborea?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:50.020300+00:00",
+        "sha256": "0850f5c065f797a312b2dce1401d6105ee7734a6a867cdc117e988353fec1d86",
+        "cache_file": "c7bfb62ecf7f546f3c35aba1771290f88e7f1ce15ba76065b15ec3b3a07e266a.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Paragorgia?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:49.181260+00:00",
+        "sha256": "5677a739a5244288a629fac811f089f2f7231996dda2548f5573c054c5fd9603",
+        "cache_file": "899e7c489218b58e2a3ea7964425908d17e2fdec4ad7812015d86db1e6b7bc36.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Paralomis%20multispina?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:50.767754+00:00",
+        "sha256": "7cca8fc345dc57add72ae5a7edd3efe04abce4280982e23ab285a4e9adf1c7f3",
+        "cache_file": "509a0960328bafaa0ed247408426aba5760846fcf4a2ca28d715492e5812aec2.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Parastenella?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:51.686074+00:00",
+        "sha256": "de4bd8841cba03f0a81fb67e58cf243df309e8e17c8734f1ad6158e135d2b608",
+        "cache_file": "1fd5a729b439b58a20af9066f7118ca4ca1614b2b0d7e9aaf9b42a78323e8c9b.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Peniagone?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:52.425977+00:00",
+        "sha256": "fab46463512496b51e57bbbdf2577355c2db1fd110f8d6a2551072c7af4a591c",
+        "cache_file": "7f67e40af04141606c3707e7634635ee271bfc6da50263614b4ee1a9cc6e9f30.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pennatula%20phosphorea?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:53.350553+00:00",
+        "sha256": "626deddc1c6162b2ac7723283aa5ed9cec4429a8f5048d7d210bec0cdcfa30ce",
+        "cache_file": "5deaa5e3ac228ae56e5a1584db1dcbfd69ccf69bec090ccb142e46bb65d97741.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Porifera?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:54.044309+00:00",
+        "sha256": "b7a74dcdd889953e9f88410babe178a4f12e1ba51b0ba7253aa1f57c3e873cd4",
+        "cache_file": "021cd00734938045b06661c7ed2d3a968bf3a3fff09b9a6094d2e4608080b1ae.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Psathyrometra%20fragilis?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:54.759557+00:00",
+        "sha256": "b44e58335511ddc527adbcc1c8898435a484924aeeb5793ea6c4916eab423309",
+        "cache_file": "e4ecee9822b84a37ce8a4e286daa225b6bf12538de6ee4a89372b8a2fa712a25.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Psolus%20squamatus?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:55.506927+00:00",
+        "sha256": "1842005a75c94f966da84ac9f730519039c6648e1cad8a605d549698255c1102",
+        "cache_file": "a5d4c81469cdb3aa44770ce7f1ff2c0a2519febc4e2eb70b8c4595026ecb3775.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Ptychogastria%20polaris?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:56.275645+00:00",
+        "sha256": "162876e043cafad10a49cfa843067009a5a716f57205bc03bc1e325fe1116adf",
+        "cache_file": "bca7fd8dba396df4161f42f9a5e3ffcff800e40c7a3e40bdb8e71d88e8a53b76.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Pyrosoma%20atlanticum?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:57.161582+00:00",
+        "sha256": "fcdf8e3e6a01ad4e9546f83b1d2c2dac3ecc0ca028b33a5521d20c67ec4c51d1",
+        "cache_file": "f5cfafb6e490230d0352e0443e6fb0dcd71914033d7dd39e0672ac0a3b5602ac.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Rathbunaster%20californicus?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:58.034877+00:00",
+        "sha256": "1321a2b43f085c7a752c126d98e98ec2d3973d82835390afae03557bea55c1d8",
+        "cache_file": "1c38e1738de6a880e5579728a75aa7e13c59a7d18873a986571a970d5eac5350.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Scleractinia?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:58.686372+00:00",
+        "sha256": "36fff1699fa14a8213eb65531252b61c6336a058872f71df3ce0cf884f256ac8",
+        "cache_file": "6000e5c1c59d2d8e5f59d8ee8765a607ad1800211140fc33da0f63d004b29067.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Scotoplanes%20globosa?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:59.835354+00:00",
+        "sha256": "6861e21208954d561f7383922559c28244ab9989e76996d187f3d48e178fdba6",
+        "cache_file": "dcdc64df553d143d86347dad73ebad2069ea60ec6b76d42f144711f85291b091.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Scotoplanes?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:38:59.259569+00:00",
+        "sha256": "7352a8645fe96639b70d81f5f294bfaae667cdd0c0d3a23517896824b54616a3",
+        "cache_file": "83cfc7316ed0490ba5be93abbf52ef78176c04afd307495ea39968770dd37c1f.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Sebastes%20diploproa?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:39:01.289828+00:00",
+        "sha256": "a906101ccbad933262031d3f5cb3c64cd483e823b04ce2207eada7d960818edd",
+        "cache_file": "72da622b3d8f3b9c30f14551ba65f53a83b77ef66baf384ab8cb5e9da8852189.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Sebastes?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:39:00.529764+00:00",
+        "sha256": "184a6082d57e2ccac8a92956a4b1187b12db6b4f36ff83c5eb04026783ef333a",
+        "cache_file": "5aabb7357b26c2e0ff40045be140e06a2d85d216d0523808d61d938d644beb15.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Sebastolobus?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:39:01.863486+00:00",
+        "sha256": "dd00dedaf0c6ca643b0df291c35bcceb376e6afb35ed1e8daacd856cdd4e9feb",
+        "cache_file": "b1523ac60619c0116cae0bc74d35e781fb7fff2da9f9e0ccb6b17de72eaea804.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Serpulidae?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:39:02.659588+00:00",
+        "sha256": "ecfd9b5c36aa7a65ab4d04dd03f0516250ddb8c4e760838a4d320775cc8937d9",
+        "cache_file": "0c6b0fa5948e3b611312c3595417c80272ee2eafb611048e754232624dbf09bd.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Staurocalyptus?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:39:03.331234+00:00",
+        "sha256": "7506847f23dfb1eee31a2256795097c25b4b41cfc78a10c3b1fc339390a7b10b",
+        "cache_file": "5ee276bee196be64a938524cdd53f51c4ff37afc08e2997a6b88a49cc4915b00.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Strongylocentrotus%20fragilis?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:39:04.413038+00:00",
+        "sha256": "aa0a6d5fc8897a6b6e0de622f82ef2d9f03ebf46634e57fe61afbc24a63eae8a",
+        "cache_file": "99435b59bbfd753c2359e0175ee0614a63d852b1b4968a8cbd7d59ff1eca1971.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Tunicata?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:39:05.796726+00:00",
+        "sha256": "b00345804a84d1b2e8988849a1628ef6bc6a4a39944aebd47f2d8a5c767f5ec5",
+        "cache_file": "836ea94e453cbd4028a277bb4cd5eaaeb2796731900f74a687fbdcdd1c94309e.json"
+      },
+      {
+        "url": "https://www.marinespecies.org/rest/AphiaRecordsByName/Vesicomyidae?like=false&marine_only=false&extant_only=false",
+        "retrieved_at_utc": "2026-10-21T10:39:07.420812+00:00",
+        "sha256": "78b94c30bd3ac71f0a52695eab2fc224c412e768212c27c7fe753c71e9891611",
+        "cache_file": "738a59c9fabc08751d2c73e46f9d9ff99a77fdc49789555d03e8130eb6667774.json"
+      }
+    ],
+    "class_map": {
+      "file_name": "class_map.json",
+      "sha256": "f100324aa0c01071d91f21d9e4febef0af47d70515ec36bbcd2adf759835f576"
+    }
+  }
+}
